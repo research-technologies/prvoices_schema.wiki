@@ -1,6 +1,6 @@
 * [[Title]]
 * [[Creator]]
-* [[Collaborator]]
+* [[Contributor]]
 * [[Description]]
 * [[Context Statement]]
 * [[Keywords]]
