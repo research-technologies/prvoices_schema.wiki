@@ -1,5 +1,5 @@
-* [Title](Creators)
-* Creators
+* [Title]
+* [[Creator]]
 * Collaborators
 * Description
 * Context Statement
