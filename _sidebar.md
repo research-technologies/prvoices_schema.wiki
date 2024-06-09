@@ -36,12 +36,12 @@
 * [[Related video]]
 * [[Related Output]]
 * [[Files]]
-  * Image Credit
-  * Measurements
-  * Rights
-  * Media Type
-  * License
-  * File Access Level
+  * [[Image Credit]]
+  * [[Measurements]]
+  * [[Rights]]
+  * [[Media Type]]
+  * [[License]]
+  * [[File Access Level]]
 * [[Current Research Institute]]
 * [[Additional Information]]
 * [[Year]]
