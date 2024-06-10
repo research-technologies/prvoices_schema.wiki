@@ -1,3 +1,3 @@
 # Artefact
 
-[IsPartOf](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#ispartof)
+A reference to a digital object that represents an artefact used to represent non-text outputs. Important to its schema, therefore, is a number of attributes that allow the flexible description of the output...
