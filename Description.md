@@ -45,3 +45,11 @@ _Controlled List Values:_
 * **Other**: Other description information that does not fit into an existing category.
 
 
+## Used by
+* [Article](https://github.com/research-technologies/prvoices_schema/wiki/Article)
+* [Book](https://github.com/research-technologies/prvoices_schema/wiki/Book)
+* [Book Chapter](https://github.com/research-technologies/prvoices_schema/wiki/Book-chapter)
+* [Conference Item](https://github.com/research-technologies/prvoices_schema/wiki/Conference-item)
+* [Dataset](https://github.com/research-technologies/prvoices_schema/wiki/Dataset)
+* [Report](https://github.com/research-technologies/prvoices_schema/wiki/Report)
+* [Thesis](https://github.com/research-technologies/prvoices_schema/wiki/Thesis)
