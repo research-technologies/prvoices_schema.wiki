@@ -1,4 +1,4 @@
-# Type of [[portfolioItem#portfolioItemIdentifier]]
+# Type of [[portfolioItemIdentifier|portfolioItem#portfolioItemIdentifier]]
 
 ## RAiD
 
