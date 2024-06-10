@@ -20,9 +20,9 @@ Sub-properties:
   * [givenName](#givenname)
   * [familyName](#familyname)
 * [title](#title)
-  *[titleType](#titletype)
+  * [titleType](#titletype)
 * [date](#date)
-  * [dateType](#dateType}
+  * [dateType](#dateType)
 
 
 **Example XML**
@@ -47,10 +47,6 @@ Sub-properties:
         <title xml:lang="en">Example title</title>
         <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
       </titles>
-      <dates>
-        <date dateType="Publication">
-          <dateStart></dateStart>
-      <dates>
       <dates>
         <date dateType="Issued">2022-08-01</date>
         <date dateType="Collected">2004-03-02/2005- 06-02</date>
