@@ -15,10 +15,6 @@ Sub-properties:
 * [portfolioItemIdentifier](#portfolioitemidentifier)
   * [portfolioItemIdentifierType](#portfolioitemidentifiertype)
 * [creator](#creator)
-  * [creatorName](#creatorname)
-    * [nameType](#nametype)
-  * [givenName](#givenname)
-  * [familyName](#familyname)
 * [title](#title)
   * [titleType](#titletype)
 * [publicationYear](#publicationyear)
@@ -140,50 +136,7 @@ Where applicable we have used [DataCite's Appendix 1: Controlled List Definition
 
 To supply multiple creators, repeat this property.
 
-## creatorName
-
-**Occurrences**: 1
-
-**Definition**: The full name of the related item creator.
-
-**Allowed values, examples, other constraints:**
-
-_Examples:_ Charpy, Antoine; Jemison, Mae; Foo Data Center
-
-_Note:_ The personal name, format should be: family, given. Non-roman names may be transliterated according to the [ALA-LC tables](https://www.loc.gov/catdir/cpso/roman.html).
-
-## nameType
-
-**Occurrences**: 0-1
-
-**Definition**: The type of name.
-
-**Allowed values, examples, other constraints**:
-
-_Controlled List Values:_
-
-_Organizational_
-_Personal_
-
-## givenName
-
-**Occurrences**: 0-1
-
-**Definition**: The personal or first name of the creator.
-
-**Allowed values, examples, other constraints**:
-
-_Examples based on the above names:_ Antoine; Mae
-
-## familyName
-
-**Occurrences**: 0-1
-
-**Definition**: The surname or last name of the creator.
-
-**Allowed values, examples, other constraints**:
-
-Examples based on the above names: Charpy; Jemison
+For sub-properties, definitions, examples, and usage notes see [[Portfolio Creator|Creator]]
 
 # title
 
