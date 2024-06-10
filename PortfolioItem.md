@@ -14,9 +14,6 @@ Sub-properties:
 * [relationType](#relationtype)
 * [portfolioItemIdentifier](#portfolioitemidentifier)
   * [portfolioItemIdentifierType](#portfolioitemidentifiertype)
-  * [portfolioMetadataScheme](#portfoliometadatascheme)
-  * [schemeURI](#schemeuri)
-  * [schemeType](#schemetype)
 * [creator](#creator)
   * [creatorName](#creatorname)
     * [nameType](#nametype)
@@ -82,7 +79,7 @@ See the individual portfolioItem pages for definitions, examples, and usage note
 
 **Occurrences**: 1
 
-**Definition**: Description of the relationship of the resource being registered (A) and the related item (B).
+**Definition**: Description of the relationship of the portfolio resource (A) and the portfolio item (B).
 
 **Allowed values, examples, other constraints:**
 
@@ -135,104 +132,76 @@ _Use the controlled list values as stated in [DataCite relatedIdentifierType](ht
 
 Where applicable we have used [DataCite's Appendix 1: Controlled List Definitions - relatedIdentifierType](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relatedIdentifierType/) for definitions, examples, and usage notes (just replace the string `relatedItem` with `portfolioItem`). Otherwise see [[portfolioItemIdentifierType]]
 
-### relatedMetadataScheme
+# creator
 
-Occurrences: 0-1
+**Occurrences**: 0-n
 
-Definition: The name of the scheme.
-
-Allowed values, examples, other constraints:
-
-Use only with this relation pair: ([HasMetadata](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#hasmetadata)/ [IsMetadataFor](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#ismetadatafor))
-
-See [Appendix 1: Controlled List Definitions - relationType - HasMetadata](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#hasmetadata) for example.
-
-20.1.c schemeURI[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#c-schemeuri)
-Occurrences: 0-1
-
-Definition: The URI of the relatedMetadataScheme.
-
-Allowed values, examples, other constraints:
-
-Use only with this relation pair: ([HasMetadata](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#hasmetadata)/ [IsMetadataFor](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#ismetadatafor))
-
-See [Appendix 1: Controlled List Definitions - relationType - HasMetadata](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#hasmetadata) for example.
-
-20.1.d schemeType[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#d-schemetype)
-Occurrences: 0-1
-
-Definition: The type of the relatedMetadataScheme, linked with the schemeURI.
-
-Allowed values, examples, other constraints:
-
-Use only with this relation pair: ([HasMetadata](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#hasmetadata)/ [IsMetadataFor](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#ismetadatafor))
-
-Examples: XSD, DDT, Turtle
-
-20.2 creator[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#creator)
-Occurrences: 0-n
-
-Definition: The institution or person responsible for creating the related resource.
+**Definition**: The institution or person responsible for creating the related resource.
 
 To supply multiple creators, repeat this property.
 
-20.2.1 creatorName[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#creatorname)
-Occurrences: 1
+## creatorName
 
-Definition: The full name of the related item creator.
+**Occurrences**: 1
 
-Allowed values, examples, other constraints:
+**Definition**: The full name of the related item creator.
 
-Examples: Charpy, Antoine; Jemison, Mae; Foo Data Center
+**Allowed values, examples, other constraints:**
 
-Note: The personal name, format should be: family, given. Non-roman names may be transliterated according to the [ALA-LC tables](https://www.loc.gov/catdir/cpso/roman.html).
+_Examples:_ Charpy, Antoine; Jemison, Mae; Foo Data Center
 
-20.2.1.a nameType[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#a-nametype)
-Occurrences: 0-1
+_Note:_ The personal name, format should be: family, given. Non-roman names may be transliterated according to the [ALA-LC tables](https://www.loc.gov/catdir/cpso/roman.html).
 
-Definition: The type of name.
+## nameType
 
-Allowed values, examples, other constraints:
+**Occurrences**: 0-1
 
-Controlled List Values:
+**Definition**: The type of name.
 
-Organizational
+**Allowed values, examples, other constraints**:
 
-Personal
+_Controlled List Values:_
 
-20.2.2 givenName[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#givenname)
-Occurrences: 0-1
+_Organizational_
+_Personal_
 
-Definition: The personal or first name of the creator.
+## givenName
 
-Allowed values, examples, other constraints:
+**Occurrences**: 0-1
 
-Examples based on the [20.2.1](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#id5) names: Antoine; Mae
+**Definition**: The personal or first name of the creator.
 
-20.2.3 familyName[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#familyname)
-Occurrences: 0-1
+**Allowed values, examples, other constraints**:
 
-Definition: The surname or last name of the creator.
+_Examples based on the above names:_ Antoine; Mae
 
-Allowed values, examples, other constraints:
+## familyName
 
-Examples based on the [20.2.1](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#id5) names: Charpy; Jemison
+**Occurrences**: 0-1
 
-20.3 title[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#title)
-Occurrences: 1-n
+**Definition**: The surname or last name of the creator.
 
-Definition: Title of the related item.
+**Allowed values, examples, other constraints**:
 
-Allowed values, examples, other constraints:
+Examples based on the above names: Charpy; Jemison
 
-Example: Journal of the American Chemical Society
+# title
 
-20.3.a titleType[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#a-titletype)
-Occurrences: 0-1
+**Occurrences**: 1-n
 
-Definition: Type of the related item title. Use this sub-property to add a subtitle, translation, or alternate title to the main title. The primary title of the related item should not have a titleType sub-property.
+**Definition**: Title of the related item.
 
-Allowed values, examples, other constraints:
+**Allowed values, examples, other constraints**:
+
+_Example: _Journal of the American Chemical Society
+
+## titleType
+
+**Occurrences**: 0-1
+
+**Definition**: Type of the related item title. Use this sub-property to add a subtitle, translation, or alternate title to the main title. The primary title of the related item should not have a titleType sub-property.
+
+**Allowed values, examples, other constraints**:
 
 The titleType sub-property is used when more than a single title is provided. Unless otherwise indicated by titleType, a title is considered to be the main title.
 
