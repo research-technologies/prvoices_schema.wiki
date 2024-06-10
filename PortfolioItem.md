@@ -18,7 +18,7 @@ Sub-properties:
   * [creatorName](#creatorname)
     * [nameType](#nametype)
   * [givenName](#givenname)
-  *[familyName](#familyname)
+  * [familyName](#familyname)
 * [title](#title)
   *[titleType](#titletype)
 * [date](#date)
