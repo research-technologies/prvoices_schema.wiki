@@ -13,7 +13,7 @@
 * [[Date Range of Outputs]]
 * [[Project]]
 * [[Research Group]]
-* [[Portfolio Items]]
+* [[PortfolioItem]]
   * [[Artefact]]
   * [[Article]]
   * [[Book]]
