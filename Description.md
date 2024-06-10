@@ -46,10 +46,23 @@ _Controlled List Values:_
 
 
 ## Used by
+* [Artefact](https://github.com/research-technologies/prvoices_schema/wiki/Artefact)
 * [Article](https://github.com/research-technologies/prvoices_schema/wiki/Article)
 * [Book](https://github.com/research-technologies/prvoices_schema/wiki/Book)
 * [Book Chapter](https://github.com/research-technologies/prvoices_schema/wiki/Book-chapter)
+* [Composition](https://github.com/research-technologies/prvoices_schema/wiki/Composition)
 * [Conference Item](https://github.com/research-technologies/prvoices_schema/wiki/Conference-item)
 * [Dataset](https://github.com/research-technologies/prvoices_schema/wiki/Dataset)
+* [Design](https://github.com/research-technologies/prvoices_schema/wiki/Design)
+* [Devices and Products](https://github.com/research-technologies/prvoices_schema/wiki/Devices-and-products)
+* [Digital and Visual Media](https://github.com/research-technologies/prvoices_schema/wiki/Digital-or-visual-media)
+* [Exhibition](https://github.com/research-technologies/prvoices_schema/wiki/Exhibition)
+* [Online Education Resource](https://github.com/research-technologies/prvoices_schema/wiki/Online-educational-resource)
+* [Other](https://github.com/research-technologies/prvoices_schema/wiki/Other)
+* [Patent](https://github.com/research-technologies/prvoices_schema/wiki/Patent)
+* [Performance](https://github.com/research-technologies/prvoices_schema/wiki/Performance)
+* Portfolio
 * [Report](https://github.com/research-technologies/prvoices_schema/wiki/Report)
+* [Software](https://github.com/research-technologies/prvoices_schema/wiki/Software)
 * [Thesis](https://github.com/research-technologies/prvoices_schema/wiki/Thesis)
+* [Website](https://github.com/research-technologies/prvoices_schema/wiki/Website)
