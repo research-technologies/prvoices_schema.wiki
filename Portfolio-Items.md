@@ -10,9 +10,8 @@ Can be used to provide series information or a text citation where the related r
 
 Sub-properties:
 
-* PortfolioItem
-  * [relatedItemType](#relateditemtype)
-  * [relationType](#relationtype)
+* [relatedItemType](#relateditemtype)
+* [relationType](#relationtype)
 * [relatedItemIdentifier](#relateditemidentifier)
   * [relatedItemIdentifierType](#relateditemidentifiertype)
   * [relatedMetadataScheme](#relatedmetadatascheme)
@@ -47,7 +46,7 @@ Note
 
 See [Using PortfolioItem for information and related resources](portfolio-item-guidance) for guidance.
 
-### portfolioItemType
+## portfolioItemType
 
 **Occurrences**: 1
 
@@ -79,7 +78,7 @@ _Use the controlled list values:_
 
 See the individual portfolioItem pages for definitions, examples, and usage notes.
 
-### relationType
+## relationType (??)
 
 **Occurrences**: 1
 
@@ -87,27 +86,29 @@ See the individual portfolioItem pages for definitions, examples, and usage note
 
 **Allowed values, examples, other constraints:**
 
-Use the controlled list values as stated in [12.b relationType](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relatedidentifier/#b):
+_Use the controlled list values:_
 
-[HasPart](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relationType/#haspart)
+[HasPart](https://schema.org/hasPart)
 
-20.1 relatedItemIdentifier[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#relateditemidentifier)
-Occurrences: 0-1
+## portfolioItemIdentifier
 
-Definition: The identifier for the related item.
+**Occurrences**: 0-1
 
-Allowed values, examples, other constraints:
+**Definition**: The identifier for the related item.
 
-Example: 10.1021/jacs.9b01862
+**Allowed values, examples, other constraints**:
 
-If relatedItemIdentifier is provided, an identical [12. RelatedIdentifier](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relatedidentifier/#id1) is strongly recommended for indexing.
+_Example:_ 10.1021/jacs.9b01862
 
-20.1.a relatedItemIdentifierType[](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relateditem/#a-relateditemidentifiertype)
-Occurrences: 0-1
+If portfolioItemIdentifier is provided, an identical [[Identifier]] is strongly recommended for indexing. (???????)
 
-Definition: The type of the Identifier for the related item.
+### portfolioItemIdentifierType
 
-Allowed values, examples, other constraints:
+**Occurrences**: 0-1
+
+**Definition**: The type of the Identifier for the related item.
+
+**Allowed values, examples, other constraints:**
 
 Use the controlled list values as stated in [12.a relatedIdentifierType](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relatedidentifier/#a):
 
