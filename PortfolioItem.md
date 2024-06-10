@@ -146,4 +146,8 @@ _Use the controlled list values as stated in [DataCite relatedIdentifierType](ht
 
 Where applicable we have used [DataCite's Appendix 1: Controlled List Definitions - relatedIdentifierType](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relatedIdentifierType/) for definitions, examples, and usage notes (just replace the string `relatedItem` with `portfolioItem`). Otherwise see [[portfolioItemIdentifierType]]
 
+## creator
 
+## title
+
+## date
