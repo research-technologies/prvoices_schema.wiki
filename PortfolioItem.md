@@ -14,12 +14,48 @@ Sub-properties:
 * [relationType](#relationtype)
 * [portfolioItemIdentifier](#portfolioitemidentifier)
   * [portfolioItemIdentifierType](#portfolioitemidentifiertype)
+* [creator](#creator)
+  * [creatorName](#creatorname)
+    * [nameType](#nametype)
+  * [givenName](#givenname)
+  *[familyName](#familyname)
+* [title](#title)
+  *[titleType](#titletype)
+* [date](#date)
+  * [dateType](#dateType}
+
 
 **Example XML**
 ```
   <portfolioItems>
     <portfolioItem relationType="hasPart" portfolioItemType="Artefact">
       <portfolioItemIdentifier portfolioItemIdentifierType="DOI">10.1234/d28ghgfr</portfolioItemIdentifier>
+      <creators>
+        <creator>
+          <creatorName nameType="Personal">Garcia, Sofia</creatorName>
+          <givenName>Sofia</givenName>
+          <familyName>Garcia</familyName>
+          <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
+          <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
+        </creator>
+        <creator>
+          <creatorName xml:lang="en" nameType="Organizational">California Digital Library</creatorName>
+          <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/03yrm5c26</nameIdentifier>
+        </creator>
+      </creators>
+      <titles>
+        <title xml:lang="en">Example title</title>
+        <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
+      </titles>
+      <dates>
+        <date dateType="Publication">
+          <dateStart></dateStart>
+      <dates>
+      <dates>
+        <date dateType="Issued">2022-08-01</date>
+        <date dateType="Collected">2004-03-02/2005- 06-02</date>
+        <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
+      </dates>
     </portfolioItem>
   </portfolioItems>
 ```
@@ -113,3 +149,5 @@ _Use the controlled list values as stated in [DataCite relatedIdentifierType](ht
 * [w3id](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relatedIdentifierType/#w3id)
 
 Where applicable we have used [DataCite's Appendix 1: Controlled List Definitions - relatedIdentifierType](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relatedIdentifierType/) for definitions, examples, and usage notes (just replace the string `relatedItem` with `portfolioItem`). Otherwise see [[portfolioItemIdentifierType]]
+
+
