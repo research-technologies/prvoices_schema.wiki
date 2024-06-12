@@ -14,7 +14,7 @@
 * [[Publisher]]
 * [[Digital Object Identifier (DOI)]]
 * [[Web Address (URL)]]
-* [[Research Area (CREAM only)]]
+* [[Subject]]
 * [[Funder]]
 * [[Date Range of Outputs]]
 * [[Project]]
