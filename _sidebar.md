@@ -7,7 +7,7 @@
 * [[Keywords]]
 * [[Date]]
 * [[Publisher]]
-* [[Digital Object Identifier (DOI)]]
+* [[Alternate Identifier]]
 * [[Web Address (URL)]]
 * [[Subject]]
 * [[Funder]]
