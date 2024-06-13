@@ -5,6 +5,7 @@
 * [[Description]]
 * [[Context Statement]]
 * [[Keywords]]
+* [[Date]]
 * [[Publisher]]
 * [[Digital Object Identifier (DOI)]]
 * [[Web Address (URL)]]
