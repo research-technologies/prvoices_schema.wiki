@@ -8,7 +8,8 @@ A reference to a digital object that represents an artefact used to represent no
 * [Description](https://github.com/research-technologies/prvoices_schema/wiki/Description)
 * [Creators](https://github.com/research-technologies/prvoices_schema/wiki/Creator) (M)
 * [Contributors](https://github.com/research-technologies/prvoices_schema/wiki/Contributor)
-* Keywords
+* [Subject](https://github.com/research-technologies/prvoices_schema/wiki/Subject)
+  * Keywords
 * [Date](https://github.com/research-technologies/prvoices_schema/wiki/Date)
 * Place of publication
 * [Alternate Identifier(s)](https://github.com/research-technologies/prvoices_schema/wiki/Alternate-Identifier)
@@ -16,7 +17,7 @@ A reference to a digital object that represents an artefact used to represent no
   * Web address (URL)
 * Research area
 * [Funder](https://github.com/research-technologies/prvoices_schema/wiki/Funder)
-* Project
+* [Project](https://github.com/research-technologies/prvoices_schema/wiki/Project)
 * Research group
 * [Publisher or commissioning body](https://github.com/research-technologies/prvoices_schema/wiki/Publisher)
 * [Related Output](https://github.com/research-technologies/prvoices_schema/wiki/Related-Output)
