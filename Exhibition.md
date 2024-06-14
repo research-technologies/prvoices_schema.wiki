@@ -3,23 +3,26 @@ A list of attributes recommended for the 'exhibition' type are listed below. Tho
 
 ## Attributes
 * [Identifier](https://github.com/research-technologies/prvoices_schema/wiki/Identifier) (M)
-* [Title of work](https://github.com/research-technologies/prvoices_schema/wiki/Title) (M)
-* Exhibition title
+* [Titles](https://github.com/research-technologies/prvoices_schema/wiki/Title) (M)
+  * Title of Work
+  * Exhibition title
 * [Description](https://github.com/research-technologies/prvoices_schema/wiki/Description)
+  * Additional Information (as descriptionType="Other")
 * [Creators](https://github.com/research-technologies/prvoices_schema/wiki/Creator) (M)
 * [Contributors](https://github.com/research-technologies/prvoices_schema/wiki/Contributor)
-* Keywords
 * [Date](https://github.com/research-technologies/prvoices_schema/wiki/Date)
-* [Alternate Identifier(s)](https://github.com/research-technologies/prvoices_schema/wiki/Alternate-Identifier) - may include DOI and/or external web address
+* [Alternate Identifier(s)](https://github.com/research-technologies/prvoices_schema/wiki/Alternate-Identifier)
+  * Digital Object Identifier (DOI)
+  * Web address (URL)
 * [Subject](https://github.com/research-technologies/prvoices_schema/wiki/Subject)
+  * Keywords
 * [Funder](https://github.com/research-technologies/prvoices_schema/wiki/Funder)
-* Project
+* [Project](https://github.com/research-technologies/prvoices_schema/wiki/Project)
 * Research group
 * [Publisher or commissioning body](https://github.com/research-technologies/prvoices_schema/wiki/Publisher)
 * [Related Output](https://github.com/research-technologies/prvoices_schema/wiki/Related-Output)
 * Files
 * Current Research Institute
-* Additional information
 
 ## Example XML
 ```
@@ -82,4 +85,8 @@ A list of attributes recommended for the 'exhibition' type are listed below. Tho
     <awardTitle>Institutionalizing global genetic-resource commons. Global Strategies for accessing and using essential public knowledge assets in the life sciences</awardTitle>
   </fundingReference>
 </fundingReferences>
+<project>
+    https://handle.net/10378.1/1590366
+</project>
+<publisher xml:lang="en" publisherIdentifier="https://ror.org/04ycpbx82" publisherIdentifierScheme="ROR" schemeURI="https://ror.org/">University of Westminster</publisher>
 ```
