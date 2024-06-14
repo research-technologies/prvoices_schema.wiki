@@ -4,17 +4,18 @@ A reference to a digital object that represents an artefact used to represent no
 
 ## Attributes:
 * [Identifier](https://github.com/research-technologies/prvoices_schema/wiki/Identifier) (M)
-* [Title](https://github.com/research-technologies/prvoices_schema/wiki/Title)
-* [Creators](https://github.com/research-technologies/prvoices_schema/wiki/Creator)
+* [Title](https://github.com/research-technologies/prvoices_schema/wiki/Title) (M)
 * [Description](https://github.com/research-technologies/prvoices_schema/wiki/Description)
+* [Creators](https://github.com/research-technologies/prvoices_schema/wiki/Creator) (M)
 * [Contributors](https://github.com/research-technologies/prvoices_schema/wiki/Contributor)
 * Keywords
-* Date
+* [Date](https://github.com/research-technologies/prvoices_schema/wiki/Date)
 * Place of publication
-* Digital Object Identifier (DOI)
-* Web address (URL)
+* [Alternate Identifier(s)](https://github.com/research-technologies/prvoices_schema/wiki/Alternate-Identifier)
+  * (DOI)
+  * Web address (URL)
 * Research area
-* Funder
+* [Funder](https://github.com/research-technologies/prvoices_schema/wiki/Funder)
 * Project
 * Research group
 * [Publisher or commissioning body](https://github.com/research-technologies/prvoices_schema/wiki/Publisher)
