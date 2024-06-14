@@ -2,8 +2,8 @@
 
 A reference to a digital object that represents an artefact used to represent non-text outputs. Important to its schema, therefore, is a number of attributes that allow the flexible description of the output...
 
-## Recommended attributes:
-* [Identifier](https://github.com/research-technologies/prvoices_schema/wiki/Identifier)
+## Attributes:
+* [Identifier](https://github.com/research-technologies/prvoices_schema/wiki/Identifier) (M)
 * [Title](https://github.com/research-technologies/prvoices_schema/wiki/Title)
 * [Creators](https://github.com/research-technologies/prvoices_schema/wiki/Creator)
 * [Description](https://github.com/research-technologies/prvoices_schema/wiki/Description)
