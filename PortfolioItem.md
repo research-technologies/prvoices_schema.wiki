@@ -50,7 +50,7 @@ Sub-properties:
       </titles>
       <dates>
         <date dateType="Issued">2022-08-01</date>
-        <date dateType="Collected">2004-03-02/2005- 06-02</date>
+        <date dateType="Collected">2004-03-02/2005-06-02</date>
         <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
       </dates>
     </portfolioItem>
