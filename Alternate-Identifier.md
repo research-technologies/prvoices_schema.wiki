@@ -3,7 +3,7 @@
 
 **Occurrences**: 0-n
 
-**Definition**: An identifier other than the primary Identifier applied to the resource being registered. Where RAiD is the primary identifier, this will often be a DOI. 
+**Definition**: An identifier other than the primary Identifier applied to the resource being registered. Where RAiD is the primary identifier, this will often be a DOI or other digital object identifier (ARK or URL).
 
 **Allowed values, examples, other constraints**:
 
@@ -21,6 +21,7 @@ Example XML
 ```
 <alternateIdentifiers>
     <alternateIdentifier alternateIdentifierType="DOI">10.34737/w3803</alternateIdentifier>
+    <alternateIdentifier alternateIdentifierType="URL">https://portfolios.org/1234</alternateIdentifier>
 </alternateIdentifiers>
 ```
 
