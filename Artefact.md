@@ -5,7 +5,6 @@ A reference to a digital object that represents non-text artefact outputs.
 Sub-properties:
 
 * [artefactType](#artefactType) (M)
-* [relationType](#relationtype) (M)
 * [artefactIdentifier](#artefactidentifier) (M)
   * [artefactIdentifierType](#artefactidentifiertype)
 * [contributor](#contributor) (M)
@@ -23,7 +22,7 @@ Sub-properties:
 **Example XML**
 ```
   <artefacts>
-    <artefact relationType="isPart" artefactType="Composition">
+    <artefact artefactType="Composition">
       <artefactIdentifier artefactIdentifierType="URL">https://my.music-scores.com1/12345</artefactIdentifier>
       <contributors>
         <contributor>
