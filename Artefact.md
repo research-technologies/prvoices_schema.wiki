@@ -4,11 +4,11 @@ A reference to a digital object that represents non-text artefact outputs.
 
 Sub-properties:
 
-* [artefactType](#portfolioitemtype)
-* [relationType](#relationtype)
-* [artefactIdentifier](#artefactidentifier)
+* [artefactType](#artefactType) (M)
+* [relationType](#relationtype) (M)
+* [artefactIdentifier](#artefactidentifier) (M)
   * [artefactIdentifierType](#artefactidentifiertype)
-* [contributor](#contributor)
+* [contributor](#contributor) (M)
   * [contributorName](#contributorname)
     * [nameType](#nametype)
   * [givenName](#givenname)
@@ -49,3 +49,55 @@ Sub-properties:
     </artefact>
   </artefacts>
 ```
+
+## artefactType
+
+**Occurrences**: 1
+
+**Definition**: The type of the artefact.
+
+**Allowed values, examples, other constraints**:
+
+_Use the controlled list values:_
+
+* [[Composition]]
+* [[Dataset]]
+* [[Design]]
+* [[Artwork]]
+* [[Illustration]]
+* [[Devices and products]]
+* [[Digital Visual media]]
+* [[Digital Time-based media]]
+* [[Software]]
+
+
+* [Clip](https://schema.org/Clip)
+* [Collection](https://schema.org/Collection)
+* [ComicStory](https://schema.org/ComicStory)
+* [Comment](https://schema.org/Comment)
+* [Conversation](https://schema.org/Conversation)
+* [Dataset](https://schema.org/Dataset)
+* [Drawing](https://schema.org/Drawing)
+* [ExercisePlan](https://schema.org/ExercisePlan)
+* [Game](https://schema.org/Game)
+* [Map](https://schema.org/Map)
+* [Movie](https://schema.org/Movie)
+* [MusicComposition](https://schema.org/MusicComposition)
+* [MusicPlaylist](https://schema.org/MusicPlaylist)
+* [MusicRecording](https://schema.org/MusicRecording)
+* [Painting](https://schema.org/Painting)
+* [Photograph](https://schema.org/Photograph)
+* [Play](https://schema.org/Play)
+* [Sculpture](https://schema.org/Sculpture)
+* [SheetMusic](https://schema.org/SheetMusic)
+* [SoftwareApplication](https://schema.org/SoftwareApplication)
+* [SoftwareSourceCode](https://schema.org/SoftwareSourceCode)
+* [VisualArtwork](https://schema.org/VisualArtwork)
+* [WebContent](https://schema.org/WebContent)
+* [WebPage](https://schema.org/WebPage)
+* [WebPageElement](https://schema.org/WebPageElement)
+* [WebSite](https://schema.org/WebSite)
+* [TVSeason](https://schema.org/TVSeason)
+* [TVSeries](https://schema.org/TVSeries)
+
+
