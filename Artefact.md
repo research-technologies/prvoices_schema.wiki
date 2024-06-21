@@ -1,36 +1,51 @@
 # Artefact
 
-A reference to a digital object that represents an artefact used to represent non-text outputs. Important to its schema, therefore, is a number of attributes that allow the flexible description of the output...
+A reference to a digital object that represents non-text artefact outputs. 
 
-## Attributes:
-* [Identifier](https://github.com/research-technologies/prvoices_schema/wiki/Identifier) (M)
-* [Title](https://github.com/research-technologies/prvoices_schema/wiki/Title) (M)
-* [Description](https://github.com/research-technologies/prvoices_schema/wiki/Description)
-* [Creators](https://github.com/research-technologies/prvoices_schema/wiki/Creator) (M)
-* [Contributors](https://github.com/research-technologies/prvoices_schema/wiki/Contributor)
-* [Subject](https://github.com/research-technologies/prvoices_schema/wiki/Subject)
-  * Keywords
-* [Date](https://github.com/research-technologies/prvoices_schema/wiki/Date)
-* Place of publication
-* [Alternate Identifier(s)](https://github.com/research-technologies/prvoices_schema/wiki/Alternate-Identifier)
-  * (DOI)
-  * Web address (URL)
-* Research area
-* [Funder](https://github.com/research-technologies/prvoices_schema/wiki/Funder)
-* [Project](https://github.com/research-technologies/prvoices_schema/wiki/Project)
-* Research group
-* [Publisher or commissioning body](https://github.com/research-technologies/prvoices_schema/wiki/Publisher)
-* [Related Output](https://github.com/research-technologies/prvoices_schema/wiki/Related-Output)
-* Files
-* Current Research Institute
-* Additional information
+Sub-properties:
 
-## Example XML
+* [artefactType](#portfolioitemtype)
+* [relationType](#relationtype)
+* [artefactIdentifier](#artefactidentifier)
+  * [artefactIdentifierType](#artefactidentifiertype)
+* [contributor](#contributor)
+  * [contributorName](#contributorname)
+    * [nameType](#nametype)
+  * [givenName](#givenname)
+  * [familyName](#familyname)
+* [title](#title)
+  * [titleType](#titletype)
+* [date](#date)
+  * [dateType](#dateType)
+  * [dateInfomation](#dateType)
+
+
+**Example XML**
 ```
-<identifier identifierType="RAiD">10.80390/180ef9c4</identifier>
-<titles>
-    <title xml:lang="en">Example title</title>
-    <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
-</titles>
-
+  <artefacts>
+    <artefact relationType="isPart" artefactType="Composition">
+      <artefactIdentifier artefactIdentifierType="URL">https://my.music-scores.com1/12345</artefactIdentifier>
+      <contributors>
+        <contributor>
+          <contributorName nameType="Personal">Garcia, Sofia</contributorName>
+          <givenName>Sofia</givenName>
+          <familyName>Garcia</familyName>
+          <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
+          <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
+        </contributor>
+        <contributor>
+          <contributorName xml:lang="en" nameType="Organizational">Royal College of Music</creatorName>
+          <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/04kwn3124</nameIdentifier>
+        </contributor>
+      </contributors>
+      <titles>
+        <title xml:lang="en">Example title</title>
+        <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
+      </titles>
+      <dates>
+        <date dateType="Published">2024-08-01</date>
+        <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
+      </dates>
+    </artefact>
+  </artefacts>
 ```
