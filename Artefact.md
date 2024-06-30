@@ -87,11 +87,11 @@ _Use the controlled list values:_
 * Sound [COAR](https://vocabularies.coar-repositories.org/resource_types/c_18cc/) [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#sound)
   * MusicalComposition [COAR](https://vocabularies.coar-repositories.org/resource_types/c_18cd/) [schema.org](https://schema.org/MusicComposition)
   * MusicRecording [schema.org](https://schema.org/MusicRecording)
-  * RadioPlay [schema.org](https://schema.org/RadioEpisode)
-  * RadioClip [schema.org](https://schema.org/RadioClip)
   * [[SpokenWord]]
-  * [[PoetryRecording]]
-  * AudioBook [schema.org](https://schema.org/Audiobook)
+    * RadioPlay [schema.org](https://schema.org/RadioEpisode)
+    * RadioClip [schema.org](https://schema.org/RadioClip)
+    * [[PoetryRecording]]
+    * AudioBook [schema.org](https://schema.org/Audiobook)
 * InteractiveResource [COAR](https://vocabularies.coar-repositories.org/resource_types/c_e9a0/) [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#interactiveresource)
   * VideoGame [schema.org](https://schema.org/VideoGame)
   * Website [COAR](https://vocabularies.coar-repositories.org/resource_types/c_7ad9/) [schema.org](https://schema.org/WebSite)
