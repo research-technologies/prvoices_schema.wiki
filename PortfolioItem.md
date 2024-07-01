@@ -11,7 +11,6 @@ Can be used to provide series information or a text citation where the related r
 Sub-properties:
 
 * [portfolioItemType](#portfolioitemtype)
-* [relationType](#relationtype)
 * [portfolioItemIdentifier](#portfolioitemidentifier)
   * [portfolioItemIdentifierType](#portfolioitemidentifiertype)
 * [creator](#creator)
@@ -29,7 +28,7 @@ Sub-properties:
 **Example XML**
 ```
   <portfolioItems>
-    <portfolioItem relationType="hasPart" portfolioItemType="Artefact">
+    <portfolioItem portfolioItemType="Artefact">
       <portfolioItemIdentifier portfolioItemIdentifierType="DOI">10.1234/d28ghgfr</portfolioItemIdentifier>
       <creators>
         <creator>
@@ -73,18 +72,6 @@ _Use the controlled list values:_
 * [[Literature]]
 
 See the individual portfolioItem pages for definitions, examples, and usage notes.
-
-## relationType (??)
-
-**Occurrences**: 1
-
-**Definition**: Description of the relationship of the portfolio resource (A) and the portfolio item (B).
-
-**Allowed values, examples, other constraints:**
-
-_Use the controlled list values:_
-
-[HasPart](https://schema.org/hasPart)
 
 ## portfolioItemIdentifier
 
