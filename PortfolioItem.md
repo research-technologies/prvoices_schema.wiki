@@ -69,24 +69,8 @@ Sub-properties:
 _Use the controlled list values:_
 
 * [[Artefact]]
-* [[Article]]
-* [[Book]]
-* [[Book chapter]]
-* [[Composition]]
-* [[Conference item]]
-* [[Dataset]]
-* [[Design]]
-* [[Devices and products]]
-* [[Digital or visual media]]
-* [[Exhibition]]
-* [[Online educational resource]]
-* [[Other]]
-* [[Patent]]
-* [[Performance]]
-* [[Report]]
-* [[Software]]
-* [[Thesis]]
-* [[Website]]
+* [[Event]]
+* [[Literature]]
 
 See the individual portfolioItem pages for definitions, examples, and usage notes.
 
