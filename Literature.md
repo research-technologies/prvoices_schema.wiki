@@ -52,38 +52,45 @@ Sub-properties:
 
 ## literatureType
 
+**Occurrences**: 1
+
+**Definition**: The type of the event.
+
+**Allowed values, examples, other constraints**:
+
+_Use the controlled list values:_
 
 * patent
   * PCT application
-  * design patent
-  * plant patent
-  * plant variety protection
-  * software patent
-  * utility model
-  * research software
-  * source code  
+  * design patent
+  * plant patent
+  * plant variety protection
+  * software patent
+  * utility model
+  * research software
+  * source code  
 * text
-  * annotation
-  * bibliography
-  * blog post
-  * book
-    * book part
-  * conference output
-    * conference paper not in proceedings
+  * annotation
+  * bibliography
+  * blog post
+  * book
+    * book part
+  * conference output
+    * conference paper not in proceedings
     * conference poster not in proceedings
-    * conference presentation
-    * conference proceedings
-      * conference paper
+    * conference presentation
+    * conference proceedings
+      * conference paper
       * conference poster
-  * journal
+  * journal
     * editorial
-    * journal article
-      * corrigendum
-      * data paper
-      * research article
-      * review article
-      * software paper
-      * letter to the editor 
+    * journal article
+      * corrigendum
+      * data paper
+      * research article
+      * review article
+      * software paper
+      * letter to the editor 
   * lecture
   * letter
   * magazine 
