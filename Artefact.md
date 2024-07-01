@@ -92,6 +92,7 @@ _Use the controlled list values:_
     * RadioClip [schema.org](https://schema.org/RadioClip)
     * [[PoetryRecording]]
     * AudioBook [schema.org](https://schema.org/Audiobook)
+    * Podcast [schema.org](https://schema.org/PodcastEpisode)
 * InteractiveResource [COAR](https://vocabularies.coar-repositories.org/resource_types/c_e9a0/) [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#interactiveresource)
   * VideoGame [schema.org](https://schema.org/VideoGame)
   * Website [COAR](https://vocabularies.coar-repositories.org/resource_types/c_7ad9/) [schema.org](https://schema.org/WebSite)
