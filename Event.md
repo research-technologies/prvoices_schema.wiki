@@ -75,3 +75,4 @@ _Use the controlled list values:_
 * SportsEvent [schema.org](https://schema.org/SportsEvent)
 * TheaterEvent [schema.org](https://schema.org/TheaterEvent)
 * VisualArtsEvent [schema.org](https://schema.org/VisualArtsEvent)
+* [[DesignCharrette]]
