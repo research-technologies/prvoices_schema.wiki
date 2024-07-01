@@ -1,6 +1,6 @@
 # Event
 
-A reference to a digital object that represents non-text artefact outputs. 
+An event that is also a research output. 
 
 Sub-properties:
 
