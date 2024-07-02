@@ -13,8 +13,8 @@ Sub-properties:
 * [portfolioItemType](#portfolioitemtype)
 * [portfolioItemIdentifier](#portfolioitemidentifier)
   * [portfolioItemIdentifierType](#portfolioitemidentifiertype)
-* [creator](#creator)
-  * [creatorName](#creatorname)
+* [contributor](#contributor)
+  * [contributtorName](#contributorname)
     * [nameType](#nametype)
   * [givenName](#givenname)
   * [familyName](#familyname)
@@ -30,19 +30,19 @@ Sub-properties:
   <portfolioItems>
     <portfolioItem portfolioItemType="Artefact">
       <portfolioItemIdentifier portfolioItemIdentifierType="DOI">10.1234/d28ghgfr</portfolioItemIdentifier>
-      <creators>
-        <creator>
-          <creatorName nameType="Personal">Garcia, Sofia</creatorName>
+      <contributors>
+        <contributor contributorType="Illustrator">
+          <contributorName nameType="Personal">Garcia, Sofia</contributorName>
           <givenName>Sofia</givenName>
           <familyName>Garcia</familyName>
           <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
           <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
-        </creator>
-        <creator>
-          <creatorName xml:lang="en" nameType="Organizational">California Digital Library</creatorName>
+        </contributor>
+        <contributor contributorType="HostingInstitution">
+          <contributorName xml:lang="en" nameType="Organizational">California Digital Library</contributorName>
           <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/03yrm5c26</nameIdentifier>
-        </creator>
-      </creators>
+        </contributor>
+      </contributors>
       <titles>
         <title xml:lang="en">Example title</title>
         <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
@@ -118,9 +118,9 @@ _Use the controlled list values as stated in [DataCite relatedIdentifierType](ht
 
 Where applicable we have used [DataCite's Appendix 1: Controlled List Definitions - relatedIdentifierType](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relatedIdentifierType/) for definitions, examples, and usage notes (just replace the string `relatedItem` with `portfolioItem`). Otherwise see [[portfolioItemIdentifierType]]
 
-## creator
+## contributor
 
-See [[Creator]] for details
+See [[Contributor]] for details
 
 ## title
 
