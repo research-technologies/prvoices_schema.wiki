@@ -73,6 +73,7 @@ _Controlled List Values:_
 * Director
 * Exhibitor
 * Film editor
+* Hosting Institution
 * Illustrator
 * Instrumentallist
 * Librettist
