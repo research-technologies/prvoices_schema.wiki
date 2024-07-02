@@ -5,7 +5,6 @@ Attributes marked with (M) should be considered mandatory.
 * [Identifier](https://github.com/research-technologies/prvoices_schema/wiki/Identifier) (M)
 * [Title](https://github.com/research-technologies/prvoices_schema/wiki/Title) (M)
 * Type
-* [Creators](https://github.com/research-technologies/prvoices_schema/wiki/Creator) (M)
 * [Contributors](https://github.com/research-technologies/prvoices_schema/wiki/Contributor) - Generally this will be editor(s)
 * [Description](https://github.com/research-technologies/prvoices_schema/wiki/Description)
   * Additional Information (as descriptionType="Other")
