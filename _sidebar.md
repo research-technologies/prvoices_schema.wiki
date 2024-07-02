@@ -1,6 +1,5 @@
 * [[Identifier]]
 * [[Title]]
-* [[Creator]]
 * [[Contributor]]
 * [[Description]]
 * [[Context Statement]]
