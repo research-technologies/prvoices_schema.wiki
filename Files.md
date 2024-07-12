@@ -2,7 +2,7 @@
 
 **Obligation**: Recommended
 
-**Occurrences**: 0-n.
+**Occurrences**: 0-n. (Occurrences below apply to each individual file. On a record-level, they are likely to be multiple)
 
 **Allowed values, examples, other constraints**:
 
@@ -60,7 +60,7 @@ Free text.
 ## uri
 **Obligation**: Mandatory
 
-**Occurrences**: 0-n
+**Occurrences**: 0-1
 
 **Definition**: URI for the file location
 
