@@ -80,7 +80,7 @@ Free text.
 ## format
 **Obligation**: Optional
 
-**Occurrences**: 0-n
+**Occurrences**: 0-1
 
 **Definition**: Technical format of the resource.
 
@@ -93,7 +93,7 @@ Use file extension or MIME type where possible, e.g., PDF, XML, MPG or applicati
 ## rights
 **Obligation**: Optional
 
-**Occurrences**: 0-n
+**Occurrences**: 0-1
 
 **Definition**: Any rights information for this resource.
 
