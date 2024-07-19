@@ -1,10 +1,10 @@
-# Identifier
+# portfolioIdentifier
 
 **Obligation**: Mandatory
 
 **Occurrences**: 1
 
-**Definition**: The Identifier is a unique string that identifies a resource.
+**Definition**: The Identifier for a portfolio is a unique string that identifies a resource.
 
 **Allowed values, examples, other constraints**:
 
@@ -16,7 +16,7 @@ A RAiD (Research Activity Identifer) registered at a RAiD Registering Authority.
 
 Example XML
 ```
-<identifier identifierType="RAiD">10.80390/180ef9c4</identifier>
+<portfolioIdentifier identifierType="RAiD">10.80390/180ef9c4<portfolioIdentifier>
 ```
 
 ## identifierType
