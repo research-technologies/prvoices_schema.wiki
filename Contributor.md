@@ -56,440 +56,440 @@ If Contributor is used, then contributorType is mandatory.
 
 _Controlled List Values:_
 
-* Abridger
-* accountablePerson
-* acquiredFrom
-* Actor
-* actor
-* Adapter
-* Addressee
-* agent
-* alumni
-* Analyst
-* Animator
-* Annotator
-* Announcer
-* Appellant
-* Appellee
-* Applicant
-* Architect
-* Arranger
-* Art copyist
-* Art director
-* artist
-* Artist
-* Artistic director
-* Assignee
-* Associated name
-* athlete
-* attendee
-* Attributed name
-* Auctioneer
-* Audio engineer
-* Audio producer
-* author
-* author
-* Author in quotations or text abstracts
-* Author of afterword, colophon, etc.
-* Author of dialog
-* Author of introduction
-* Author of introduction, etc.
-* Author of screenplay
-* Author
-* Autographer
-* awayTeam
-* bccRecipient
-* Bibliographic antecedent
-* Binder
-* Binding designer
-* Blurb writer
-* Book artist
-* Book designer
-* Book producer
-* bookingAgent
-* Bookjacket designer
-* Bookplate designer
-* Bookseller
-* borrower
-* Braille embosser
-* Broadcaster
-* broker
-* buyer
-* byArtist
-* Calligrapher
-* Camera operator
-* candidate
-* Cartographer
-* Caster
-* Casting director
-* ccRecipient
-* Censor
-* chair
-* character
-* children
-* Choreographer
-* Cinematographer
-* claimInterpreter
-* Client
-* coach
-* colleague
-* Collection registrar
-* Collector
-* Collotyper
-* colorist
-* Colorist
-* Commentator for written text
-* Commentator
-* competitor
-* Compiler
-* Complainant
-* Complainant-appellant
-* Complainant-appellee
-* Composer
-* composer
-* Compositor
-* Conceptor
-* Conceptualization
-* Conductor
-* Conference organizer
-* Conservator
-* Consultant to a project
-* Consultant
-* ContactPerson
-* Contestant
-* Contestant-appellant
-* Contestant-appellee
-* Contestee
-* Contestee-appellant
-* Contestee-appellee
-* Contractor
-* contributor
-* Contributor
-* Copyright claimant
-* Copyright holder
-* copyrightHolder
-* Corrector
-* Correspondent
-* Costume designer
-* Court governed
-* Court reporter
-* Cover designer
-* creator
-* Creator
-* creditedTo
-* Curator
-* customer
-* Dancer
-* Data contributor
-* Data curation
-* Data manager
-* DataCollector
-* DataCurator
-* DataManager
-* Dedicatee
-* Dedicator
-* Defendant
-* Defendant-appellant
-* Defendant-appellee
-* Degree committee member
-* Degree granting institution
-* Degree supervisor
-* Delineator
-* Depicted
-* Depositor
-* Designer
-* Director
-* director
-* Dissertant
-* Distribution place
-* Distributor
-* Distributor
-* DJ
-* Donor
-* Draftsman
-* Dubbing director
-* Dubious author
-* Editor
-* editor
-* editor
-* Editor of compilation
-* Editor of moving image work
-* Editor
-* Editorial director
-* Electrician
-* Electrotyper
-* employee
-* Enacting jurisdiction
-* endorsee
-* Engineer
-* Engraver
-* Etcher
-* Event place
-* Exhibitor
-* Expert
-* Facsimilist
-* Field director
-* Film director
-* Film distributor
-* Film editor
-* Film producer
-* Filmmaker
-* First party
-* followee
-* follows
-* Forger
-* Formal Analysis
-* Former owner
-* founder
-* Founder
-* fundedItem
-* funder
-* Funder
-* Funding acquisition
-* Game developer
-* Geographic information specialist
-* grantee
-* hiringOrganization
-* homeTeam
-* Honoree
-* Host institution
-* Host
-* HostingInstitution
-* Illuminator
-* Illustrator
-* illustrator
-* inker
-* Inscriber
-* instructor
-* Instrumentalist
-* Instrumentallist
-* Interviewee
-* Interviewer
-* Inventor
-* Investigation
-* Issuing body
-* Judge
-* Jurisdiction governed
-* knows
-* Laboratory director
-* Laboratory
-* landlord
-* Landscape architect
-* Lead
-* legislationPassedBy
-* legislationResponsible
-* lender
-* Lender
-* letterer
-* Libelant
-* Libelant-appellant
-* Libelant-appellee
-* Libelee
-* Libelee-appellant
-* Libelee-appellee
-* Librettist
-* Licensee
-* Licensor
-* Lighting designer
-* Lithographer
-* loser
-* Lyricist
-* lyricist
-* maintainer
-* Makeup artist
-* Manufacture place
-* Manufacturer
-* Marbler
-* Markup editor
-* Medium
-* member
-* merchant
-* Metadata contact
-* Metal-engraver
-* Methodology
-* Minute taker
-* Mixing engineer
-* Moderator
-* Monitor
-* Music copyist
-* Music programmer
-* Musical director
-* musicBy
-* musicGroupMember
-* Musician
-* Narrator
-* News anchor
-* offeredBy
-* Onscreen participant
-* Onscreen presenter
-* opponent
-* Opponent
-* organiser
-* Organizer
-* Originator
-* Other
-* Other
-* Owner
-* Panelist
-* Papermaker
-* parent
-* participant
-* Patent applicant
-* Patent holder
-* Patron
-* penciler
-* Performer
-* performer
-* Permitting agency
-* Photographer
-* Place of address
-* Plaintiff
-* Plaintiff-appellant
-* Plaintiff-appellee
-* Platemaker
-* Praeses
-* Presenter
-* Printer of plates
-* Printer
-* Printmaker
-* Process contact
-* Producer
-* Producer
-* producer
-* Production company
-* Production designer
-* Production manager
-* Production personnel
-* Production place
-* Programmer
-* Project administration
-* Project director
-* ProjectLeader
-* ProjectManager
-* ProjectMember
-* Proofreader
-* provider
-* Provider
-* Publication place
-* publishedBy
-* publisher
-* Publisher
-* Publishing director
-* Puppeteer
-* Radio director
-* Radio producer
-* Rapporteur
-* readBy
-* reader
-* recipient
-* Recording engineer
-* Recordist
-* Redaktor
-* RegistrationAgency
-* RegistrationAuthority
-* RelatedPerson
-* relatedTo
-* Remix artist
-* Renderer
-* Reporter
-* Repository
-* Research team head
-* Research team member
-* Researcher
-* Researcher
-* ResearchGroup
-* Resources
-* Respondent
-* Respondent-appellant
-* Respondent-appellee
-* Responsible party
-* Restager
-* Restorationist
-* review-assistant
-* reviewedBy
-* reviewer
-* Reviewer
-* reviewer-external
-* RightsHolder
-* Rubricator
-* Scenarist
-* Scientific advisor
-* Screenwriter
-* Scribe
-* Sculptor
-* sdPublisher
-* Second party
-* Secretary
-* seller
-* Seller
-* sender
-* Set designer
-* Setting
-* sibling
-* Signer
-* Singer
-* Software
-* Software developer
-* Sound designer
-* Sound engineer
-* Speaker
-* Special effects provider
-* spokenByCharacter
-* Sponsor
-* sponsor
-* Sponsor
-* spouse
-* Stage director
-* Stage manager
-* Standards body
-* stats-reviewer
-* Stereotyper
-* Storyteller
-* Supervision
-* Supervisor
-* Supporting host
-* Surveyor
-* Teacher
-* Technical director
-* Television director
-* Television guest
-* Television host
-* Television producer
-* Television writer
-* Thesis advisor
-* toRecipient
-* Transcriber
-* Translator
-* translator
-* translator
-* Type designer
-* Typographer
-* underName
-* University place
-* Validation
-* vendor
-* Videographer
-* Visual effects provider
-* Visualization
-* Vocalist
-* Voice actor
-* winner
-* Witness
-* Wood engraver
-* Woodcutter
-* WorkPackageLeader
-* Writer of accompanying material
-* Writer of added commentary
-* Writer of added lyrics
-* Writer of added text
-* Writer of film story
-* Writer of intertitles
-* Writer of introduction
-* Writer of preface
-* Writer of supplementary textual content
-* Writer of television story
-* Writing – original draft
-* Writing – review & editing
+- [ ] Abridger
+- [ ] accountablePerson
+- [ ] acquiredFrom
+- [ ] Actor
+- [ ] actor
+- [ ] Adapter
+- [ ] Addressee
+- [ ] agent
+- [ ] alumni
+- [ ] Analyst
+- [ ] Animator
+- [ ] Annotator
+- [ ] Announcer
+- [ ] Appellant
+- [ ] Appellee
+- [ ] Applicant
+- [ ] Architect
+- [ ] Arranger
+- [ ] Art copyist
+- [ ] Art director
+- [ ] artist
+- [ ] Artist
+- [ ] Artistic director
+- [ ] Assignee
+- [ ] Associated name
+- [ ] athlete
+- [ ] attendee
+- [ ] Attributed name
+- [ ] Auctioneer
+- [ ] Audio engineer
+- [ ] Audio producer
+- [ ] author
+- [ ] author
+- [ ] Author in quotations or text abstracts
+- [ ] Author of afterword, colophon, etc.
+- [ ] Author of dialog
+- [ ] Author of introduction
+- [ ] Author of introduction, etc.
+- [ ] Author of screenplay
+- [ ] Author
+- [ ] Autographer
+- [ ] awayTeam
+- [ ] bccRecipient
+- [ ] Bibliographic antecedent
+- [ ] Binder
+- [ ] Binding designer
+- [ ] Blurb writer
+- [ ] Book artist
+- [ ] Book designer
+- [ ] Book producer
+- [ ] bookingAgent
+- [ ] Bookjacket designer
+- [ ] Bookplate designer
+- [ ] Bookseller
+- [ ] borrower
+- [ ] Braille embosser
+- [ ] Broadcaster
+- [ ] broker
+- [ ] buyer
+- [ ] byArtist
+- [ ] Calligrapher
+- [ ] Camera operator
+- [ ] candidate
+- [ ] Cartographer
+- [ ] Caster
+- [ ] Casting director
+- [ ] ccRecipient
+- [ ] Censor
+- [ ] chair
+- [ ] character
+- [ ] children
+- [ ] Choreographer
+- [ ] Cinematographer
+- [ ] claimInterpreter
+- [ ] Client
+- [ ] coach
+- [ ] colleague
+- [ ] Collection registrar
+- [ ] Collector
+- [ ] Collotyper
+- [ ] colorist
+- [ ] Colorist
+- [ ] Commentator for written text
+- [ ] Commentator
+- [ ] competitor
+- [ ] Compiler
+- [ ] Complainant
+- [ ] Complainant-appellant
+- [ ] Complainant-appellee
+- [ ] Composer
+- [ ] composer
+- [ ] Compositor
+- [ ] Conceptor
+- [ ] Conceptualization
+- [ ] Conductor
+- [ ] Conference organizer
+- [ ] Conservator
+- [ ] Consultant to a project
+- [ ] Consultant
+- [ ] ContactPerson
+- [ ] Contestant
+- [ ] Contestant-appellant
+- [ ] Contestant-appellee
+- [ ] Contestee
+- [ ] Contestee-appellant
+- [ ] Contestee-appellee
+- [ ] Contractor
+- [ ] contributor
+- [ ] Contributor
+- [ ] Copyright claimant
+- [ ] Copyright holder
+- [ ] copyrightHolder
+- [ ] Corrector
+- [ ] Correspondent
+- [ ] Costume designer
+- [ ] Court governed
+- [ ] Court reporter
+- [ ] Cover designer
+- [ ] creator
+- [ ] Creator
+- [ ] creditedTo
+- [ ] Curator
+- [ ] customer
+- [ ] Dancer
+- [ ] Data contributor
+- [ ] Data curation
+- [ ] Data manager
+- [ ] DataCollector
+- [ ] DataCurator
+- [ ] DataManager
+- [ ] Dedicatee
+- [ ] Dedicator
+- [ ] Defendant
+- [ ] Defendant-appellant
+- [ ] Defendant-appellee
+- [ ] Degree committee member
+- [ ] Degree granting institution
+- [ ] Degree supervisor
+- [ ] Delineator
+- [ ] Depicted
+- [ ] Depositor
+- [ ] Designer
+- [ ] Director
+- [ ] director
+- [ ] Dissertant
+- [ ] Distribution place
+- [ ] Distributor
+- [ ] Distributor
+- [ ] DJ
+- [ ] Donor
+- [ ] Draftsman
+- [ ] Dubbing director
+- [ ] Dubious author
+- [ ] Editor
+- [ ] editor
+- [ ] editor
+- [ ] Editor of compilation
+- [ ] Editor of moving image work
+- [ ] Editor
+- [ ] Editorial director
+- [ ] Electrician
+- [ ] Electrotyper
+- [ ] employee
+- [ ] Enacting jurisdiction
+- [ ] endorsee
+- [ ] Engineer
+- [ ] Engraver
+- [ ] Etcher
+- [ ] Event place
+- [ ] Exhibitor
+- [ ] Expert
+- [ ] Facsimilist
+- [ ] Field director
+- [ ] Film director
+- [ ] Film distributor
+- [ ] Film editor
+- [ ] Film producer
+- [ ] Filmmaker
+- [ ] First party
+- [ ] followee
+- [ ] follows
+- [ ] Forger
+- [ ] Formal Analysis
+- [ ] Former owner
+- [ ] founder
+- [ ] Founder
+- [ ] fundedItem
+- [ ] funder
+- [ ] Funder
+- [ ] Funding acquisition
+- [ ] Game developer
+- [ ] Geographic information specialist
+- [ ] grantee
+- [ ] hiringOrganization
+- [ ] homeTeam
+- [ ] Honoree
+- [ ] Host institution
+- [ ] Host
+- [ ] HostingInstitution
+- [ ] Illuminator
+- [ ] Illustrator
+- [ ] illustrator
+- [ ] inker
+- [ ] Inscriber
+- [ ] instructor
+- [ ] Instrumentalist
+- [ ] Instrumentallist
+- [ ] Interviewee
+- [ ] Interviewer
+- [ ] Inventor
+- [ ] Investigation
+- [ ] Issuing body
+- [ ] Judge
+- [ ] Jurisdiction governed
+- [ ] knows
+- [ ] Laboratory director
+- [ ] Laboratory
+- [ ] landlord
+- [ ] Landscape architect
+- [ ] Lead
+- [ ] legislationPassedBy
+- [ ] legislationResponsible
+- [ ] lender
+- [ ] Lender
+- [ ] letterer
+- [ ] Libelant
+- [ ] Libelant-appellant
+- [ ] Libelant-appellee
+- [ ] Libelee
+- [ ] Libelee-appellant
+- [ ] Libelee-appellee
+- [ ] Librettist
+- [ ] Licensee
+- [ ] Licensor
+- [ ] Lighting designer
+- [ ] Lithographer
+- [ ] loser
+- [ ] Lyricist
+- [ ] lyricist
+- [ ] maintainer
+- [ ] Makeup artist
+- [ ] Manufacture place
+- [ ] Manufacturer
+- [ ] Marbler
+- [ ] Markup editor
+- [ ] Medium
+- [ ] member
+- [ ] merchant
+- [ ] Metadata contact
+- [ ] Metal-engraver
+- [ ] Methodology
+- [ ] Minute taker
+- [ ] Mixing engineer
+- [ ] Moderator
+- [ ] Monitor
+- [ ] Music copyist
+- [ ] Music programmer
+- [ ] Musical director
+- [ ] musicBy
+- [ ] musicGroupMember
+- [ ] Musician
+- [ ] Narrator
+- [ ] News anchor
+- [ ] offeredBy
+- [ ] Onscreen participant
+- [ ] Onscreen presenter
+- [ ] opponent
+- [ ] Opponent
+- [ ] organiser
+- [ ] Organizer
+- [ ] Originator
+- [ ] Other
+- [ ] Other
+- [ ] Owner
+- [ ] Panelist
+- [ ] Papermaker
+- [ ] parent
+- [ ] participant
+- [ ] Patent applicant
+- [ ] Patent holder
+- [ ] Patron
+- [ ] penciler
+- [ ] Performer
+- [ ] performer
+- [ ] Permitting agency
+- [ ] Photographer
+- [ ] Place of address
+- [ ] Plaintiff
+- [ ] Plaintiff-appellant
+- [ ] Plaintiff-appellee
+- [ ] Platemaker
+- [ ] Praeses
+- [ ] Presenter
+- [ ] Printer of plates
+- [ ] Printer
+- [ ] Printmaker
+- [ ] Process contact
+- [ ] Producer
+- [ ] Producer
+- [ ] producer
+- [ ] Production company
+- [ ] Production designer
+- [ ] Production manager
+- [ ] Production personnel
+- [ ] Production place
+- [ ] Programmer
+- [ ] Project administration
+- [ ] Project director
+- [ ] ProjectLeader
+- [ ] ProjectManager
+- [ ] ProjectMember
+- [ ] Proofreader
+- [ ] provider
+- [ ] Provider
+- [ ] Publication place
+- [ ] publishedBy
+- [ ] publisher
+- [ ] Publisher
+- [ ] Publishing director
+- [ ] Puppeteer
+- [ ] Radio director
+- [ ] Radio producer
+- [ ] Rapporteur
+- [ ] readBy
+- [ ] reader
+- [ ] recipient
+- [ ] Recording engineer
+- [ ] Recordist
+- [ ] Redaktor
+- [ ] RegistrationAgency
+- [ ] RegistrationAuthority
+- [ ] RelatedPerson
+- [ ] relatedTo
+- [ ] Remix artist
+- [ ] Renderer
+- [ ] Reporter
+- [ ] Repository
+- [ ] Research team head
+- [ ] Research team member
+- [ ] Researcher
+- [ ] Researcher
+- [ ] ResearchGroup
+- [ ] Resources
+- [ ] Respondent
+- [ ] Respondent-appellant
+- [ ] Respondent-appellee
+- [ ] Responsible party
+- [ ] Restager
+- [ ] Restorationist
+- [ ] review-assistant
+- [ ] reviewedBy
+- [ ] reviewer
+- [ ] Reviewer
+- [ ] reviewer-external
+- [ ] RightsHolder
+- [ ] Rubricator
+- [ ] Scenarist
+- [ ] Scientific advisor
+- [ ] Screenwriter
+- [ ] Scribe
+- [ ] Sculptor
+- [ ] sdPublisher
+- [ ] Second party
+- [ ] Secretary
+- [ ] seller
+- [ ] Seller
+- [ ] sender
+- [ ] Set designer
+- [ ] Setting
+- [ ] sibling
+- [ ] Signer
+- [ ] Singer
+- [ ] Software
+- [ ] Software developer
+- [ ] Sound designer
+- [ ] Sound engineer
+- [ ] Speaker
+- [ ] Special effects provider
+- [ ] spokenByCharacter
+- [ ] Sponsor
+- [ ] sponsor
+- [ ] Sponsor
+- [ ] spouse
+- [ ] Stage director
+- [ ] Stage manager
+- [ ] Standards body
+- [ ] stats-reviewer
+- [ ] Stereotyper
+- [ ] Storyteller
+- [ ] Supervision
+- [ ] Supervisor
+- [ ] Supporting host
+- [ ] Surveyor
+- [ ] Teacher
+- [ ] Technical director
+- [ ] Television director
+- [ ] Television guest
+- [ ] Television host
+- [ ] Television producer
+- [ ] Television writer
+- [ ] Thesis advisor
+- [ ] toRecipient
+- [ ] Transcriber
+- [ ] Translator
+- [ ] translator
+- [ ] translator
+- [ ] Type designer
+- [ ] Typographer
+- [ ] underName
+- [ ] University place
+- [ ] Validation
+- [ ] vendor
+- [ ] Videographer
+- [ ] Visual effects provider
+- [ ] Visualization
+- [ ] Vocalist
+- [ ] Voice actor
+- [ ] winner
+- [ ] Witness
+- [ ] Wood engraver
+- [ ] Woodcutter
+- [ ] WorkPackageLeader
+- [ ] Writer of accompanying material
+- [ ] Writer of added commentary
+- [ ] Writer of added lyrics
+- [ ] Writer of added text
+- [ ] Writer of film story
+- [ ] Writer of intertitles
+- [ ] Writer of introduction
+- [ ] Writer of preface
+- [ ] Writer of supplementary textual content
+- [ ] Writer of television story
+- [ ] Writing – original draft
+- [ ] Writing – review & editing
 
 ## contributorName
 
