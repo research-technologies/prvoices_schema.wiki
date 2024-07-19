@@ -5,16 +5,60 @@ A reference to a digital object that represents a non-text artefact output.
 Sub-properties:
 
 * [artefactType](#artefactType) (M)
-* [artefactIdentifier](#artefactidentifier) (M)
-  * [artefactIdentifierType](#artefactidentifiertype)
+* [contributor](#contributor) (M)
+  * [contributorName](#contributorname)
+    * [nameType](#nametype)
+  * [givenName](#givenname)
+  * [familyName](#familyname)
+  * [role](#role)
+* [title](#title)
+  * [titleType](#titletype)
+* [date](#date)
+  * [dateType](#dateType)
+  * [dateInfomation](#dateType)
+* [geoLocation](#location)
 
 **Example XML**
 ```
-  <artefacts>
-    <artefact artefactType="Composition">
-      <artefactIdentifier artefactIdentifierType="URL">https://my.music-scores.com1/12345</artefactIdentifier>
-    </artefact>
-  </artefacts>
+  <artefact artefactType="Composition">
+    <contributors>
+      <contributor contributorType="Illustrator">
+        <contributorName nameType="Personal">Garcia, Sofia</contributorName>
+          <givenName>Sofia</givenName>
+          <familyName>Garcia</familyName>
+          <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
+          <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
+      </contributor>
+      <contributor contributorType="HostingInstitution">
+        <contributorName xml:lang="en" nameType="Organizational">California Digital Library</contributorName>
+        <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/03yrm5c26</nameIdentifier>
+      </contributor>
+    </contributors>
+    <titles>
+      <title xml:lang="en">Example title</title>
+      <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
+    </titles>
+    <dates>
+      <date dateType="Issued">2022-08-01</date>
+      <date dateType="Collected">2004-03-02/2005-06-02</date>
+      <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
+    </dates>
+    <geoLocation>
+      <geoLocationPlace>Disko Bay</geoLocationPlace>
+      <geoLocationPoint>
+        <pointLongitude>-52.000000</pointLongitude>
+        <pointLatitude>69.000000</pointLatitude>
+      </geoLocationPoint>
+    </geoLocation>
+    <geoLocation>
+      <geoLocationBox>
+        <westBoundLongitude>-123.27</westBoundLongitude>
+        <eastBoundLongitude>-123.225</eastBoundLongitude>
+        <southBoundLatitude>49.24</southBoundLatitude>
+        <northBoundLatitude>49.28</northBoundLatitude>
+      </geoLocationBox>
+    </geoLocation>
+  </artefact>
 ```
 
 ## artefactType
@@ -90,3 +134,82 @@ _Use the controlled list values:_
   * RecordedData [COAR](https://vocabularies.coar-repositories.org/resource_types/CQMR-7K63/)
   * SimulationData [COAR](https://vocabularies.coar-repositories.org/resource_types/W2XT-7017/)
   * SurveyData [COAR](https://vocabularies.coar-repositories.org/resource_types/NHD0-W6SY/)
+
+## contributor
+
+See [[Contributor]] for details
+
+## title
+
+See [[Title]] for details
+
+## date
+
+**Obligation**: Mandatory
+
+**Occurrences**: 1-n
+
+**Definition**: Different dates relevant to the work.
+
+**Allowed values, examples, other constraints**:
+
+YYYY, YYYY-MM-DD, YYYY- MM-DDThh:mm:ssTZD or any other format or level of granularity described in [W3CDTF](https://www.w3.org/TR/NOTE-datetime). Use [RKMS-ISO8601](http://www.ukoln.ac.uk/metadata/dcmi/collection-RKMS-ISO8601/) standard for depicting date ranges.
+
+_Example:_ 2004-03-02/2005- 06-02.
+
+Years before 0000 must be prefixed with a - sign, e.g., -0054 to indicate 55 BC.
+
+**Sub-properties**:
+
+* [dateType](#dateType)
+* [dateInformation](#dateInformation)
+
+
+### dateType
+
+**Occurrences**: 1
+
+**Definition**: The type of date.
+
+**Allowed values, examples, other constraints**:
+
+If Date is used, dateType is mandatory.
+
+_Controlled List Values:_
+
+* [Accepted](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#accepted)
+* [Available](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#available)
+* [Copyrighted](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#copyrighted)
+* [Collected](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#collected)
+* [Created](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#created)
+* [Issued](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#issued)
+* [Published](dateType#Published)
+* [Submitted](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#submitted)
+* [Updated](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#updated)
+* [Valid](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#valid)
+* [Withdrawn](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#withdrawn)
+* [Other](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#datetype-other)
+
+See [Controlled List Definitions - dateType](#cld-dateType) for definitions and recommendations.
+
+### dateInformation
+
+**Occurrences**: 0-1
+
+**Definition**: Specific information about the date, if appropriate.
+
+**Allowed values, examples, other constraints**:
+
+Free text.
+
+May be used to provide more information about the publication, release, or collection date details, for example. May also be used to clarify dates in ancient history. Examples: 55 BC, 55 BCE.
+
+## geoLocation
+
+**Occurrences**: 0-1
+
+**Definition**: Spatial region or named place where the artefact is associated with or otherwise focussed 
+
+**Allowed values, examples, other constraints**:
+
+Based on https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/geolocation/
