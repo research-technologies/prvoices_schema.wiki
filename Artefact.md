@@ -21,31 +21,32 @@ Sub-properties:
 
 **Example XML**
 ```
-  <artefact artefactType="Composition">
+  <artefact artefactType="sculpture">
+    <identifier IdentifierType="URL">https://sculpture.org/this-is-a-sculpture</identifier>
     <contributors>
-      <contributor contributorType="Illustrator">
-        <contributorName nameType="Personal">Garcia, Sofia</contributorName>
-          <givenName>Sofia</givenName>
-          <familyName>Garcia</familyName>
-          <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
-          <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
+      <contributor contributorType="sculptor">
+        <contributorName nameType="Personal">Dumbill, Eleanor</contributorName>
+        <givenName>Eleanor</givenName>
+        <familyName>Dumbill</familyName>
+        <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
+        <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
       </contributor>
       <contributor contributorType="HostingInstitution">
-        <contributorName xml:lang="en" nameType="Organizational">California Digital Library</contributorName>
-        <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/03yrm5c26</nameIdentifier>
+        <contributorName xml:lang="en" nameType="Organizational">Victoria and Albert Museum</contributorName>
+        <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/034hh2e11</nameIdentifier>
       </contributor>
     </contributors>
     <titles>
-      <title xml:lang="en">Example title</title>
-      <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
+      <title xml:lang="en">Wonderful Sculpture</title>
+      <title xml:lang="en" titleType="Subtitle">Crocodile in repose</title>
     </titles>
     <dates>
-      <date dateType="Issued">2022-08-01</date>
-      <date dateType="Collected">2004-03-02/2005-06-02</date>
-      <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
+       <date dateType="Created">2022-08-01</date>
+       <date dateType="Collected">2004-03-02/2005-06-02</date>
+       <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
     </dates>
     <geoLocation>
-      <geoLocationPlace>Disko Bay</geoLocationPlace>
+      <geoLocationPlace>Kensington</geoLocationPlace>
       <geoLocationPoint>
         <pointLongitude>-52.000000</pointLongitude>
         <pointLatitude>69.000000</pointLatitude>
