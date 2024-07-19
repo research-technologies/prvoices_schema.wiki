@@ -23,32 +23,30 @@ Sub-properties:
 
 **Example XML**
 ```
-  <events>
-    <event eventType="Festival">
-      <artefactIdentifier artefactIdentifierType="URL">https://my.festical.org/12345</artefactIdentifier>
-      <contributors>
-        <contributor>
-          <contributorName nameType="Personal">Garcia, Sofia</contributorName>
-          <givenName>Sofia</givenName>
-          <familyName>Garcia</familyName>
-          <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
-          <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
-        </contributor>
-        <contributor>
-          <contributorName xml:lang="en" nameType="Organizational">Royal College of Music</creatorName>
-          <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/04kwn3124</nameIdentifier>
-        </contributor>
-      </contributors>
-      <titles>
-        <title xml:lang="en">Example title</title>
-        <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
-      </titles>
-      <dates>
-        <date dateType="Duration">2024-06-15/2024-08-01</date>
-        <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
-      </dates>
-    </event>
-  </events>
+  <event eventType="Festival">
+    <artefactIdentifier artefactIdentifierType="URL">https://my.festical.org/12345</artefactIdentifier>
+    <contributors>
+      <contributor>
+        <contributorName nameType="Personal">Garcia, Sofia</contributorName>
+        <givenName>Sofia</givenName>
+        <familyName>Garcia</familyName>
+        <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
+        <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
+      </contributor>
+      <contributor>
+        <contributorName xml:lang="en" nameType="Organizational">Royal College of Music</creatorName>
+        <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/04kwn3124</nameIdentifier>
+      </contributor>
+    </contributors>
+    <titles>
+      <title xml:lang="en">Example title</title>
+      <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
+    </titles>
+    <dates>
+      <date dateType="Duration">2024-06-15/2024-08-01</date>
+      <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
+    </dates>
+  </event>
 ```
 
 ## eventType
