@@ -21,5 +21,5 @@
 * [[Related Output]]
 * [[Files]]
 * [[Current Research Institute]]
-* [[Additional Information]]
+* [[Rights Statement]]
 * [[Year]]
