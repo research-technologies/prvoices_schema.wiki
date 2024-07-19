@@ -18,7 +18,7 @@ Sub-properties:
 * [date](#date)
   * [dateType](#dateType)
   * [dateInfomation](#dateType)
-* [location](#location)
+* [geoLocation](#geoLocation)
 
 
 **Example XML**
