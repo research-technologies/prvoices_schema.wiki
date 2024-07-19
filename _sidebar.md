@@ -17,7 +17,6 @@
   * [[Event]]
   * [[Artefact]]
   * [[Literature]]
-* [[Related video]]
 * [[Related Output]]
 * [[Files]]
 * [[Current Research Institute]]
