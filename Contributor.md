@@ -54,7 +54,7 @@ Sub-properties:
 
 If Contributor is used, then contributorType is mandatory.
 
-_Controlled List Values:_
+### _Controlled List Values:_
 
 - [ ] Abridger
 - [ ] accountablePerson
