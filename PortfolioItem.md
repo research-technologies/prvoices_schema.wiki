@@ -13,16 +13,6 @@ Sub-properties:
 * [portfolioItemType](#portfolioitemtype)
 * [portfolioItemIdentifier](#portfolioitemidentifier)
   * [portfolioItemIdentifierType](#portfolioitemidentifiertype)
-* [contributor](#contributor)
-  * [contributtorName](#contributorname)
-    * [nameType](#nametype)
-  * [givenName](#givenname)
-  * [familyName](#familyname)
-* [title](#title)
-  * [titleType](#titletype)
-* [date](#date)
-  * [dateType](#dateType)
-  * [dateInfomation](#dateType)
 
 
 **Example XML**
@@ -104,72 +94,3 @@ _Use the controlled list values as stated in [DataCite relatedIdentifierType](ht
 * [w3id](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relatedIdentifierType/#w3id)
 
 Where applicable we have used [DataCite's Appendix 1: Controlled List Definitions - relatedIdentifierType](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/relatedIdentifierType/) for definitions, examples, and usage notes (just replace the string `relatedItem` with `portfolioItem`). Otherwise see [[portfolioItemIdentifierType]]
-
-## contributor
-
-See [[Contributor]] for details
-
-## title
-
-See [[Title]] for details
-
-## date
-
-**Obligation**: Mandatory
-
-**Occurrences**: 1-n
-
-**Definition**: Different dates relevant to the work.
-
-**Allowed values, examples, other constraints**:
-
-YYYY, YYYY-MM-DD, YYYY- MM-DDThh:mm:ssTZD or any other format or level of granularity described in [W3CDTF](https://www.w3.org/TR/NOTE-datetime). Use [RKMS-ISO8601](http://www.ukoln.ac.uk/metadata/dcmi/collection-RKMS-ISO8601/) standard for depicting date ranges.
-
-_Example:_ 2004-03-02/2005- 06-02.
-
-Years before 0000 must be prefixed with a - sign, e.g., -0054 to indicate 55 BC.
-
-**Sub-properties**:
-
-* [dateType](#dateType)
-* [dateInformation](#dateInformation)
-
-
-### dateType
-
-**Occurrences**: 1
-
-**Definition**: The type of date.
-
-**Allowed values, examples, other constraints**:
-
-If Date is used, dateType is mandatory.
-
-_Controlled List Values:_
-
-* [Accepted](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#accepted)
-* [Available](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#available)
-* [Copyrighted](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#copyrighted)
-* [Collected](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#collected)
-* [Created](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#created)
-* [Issued](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#issued)
-* [Published](dateType#Published)
-* [Submitted](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#submitted)
-* [Updated](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#updated)
-* [Valid](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#valid)
-* [Withdrawn](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#withdrawn)
-* [Other](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/dateType/#datetype-other)
-
-See [Controlled List Definitions - dateType](#cld-dateType) for definitions and recommendations.
-
-### dateInformation
-
-**Occurrences**: 0-1
-
-**Definition**: Specific information about the date, if appropriate.
-
-**Allowed values, examples, other constraints**:
-
-Free text.
-
-May be used to provide more information about the publication, release, or collection date details, for example. May also be used to clarify dates in ancient history. Examples: 55 BC, 55 BCE.
