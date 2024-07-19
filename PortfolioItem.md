@@ -33,8 +33,8 @@ Sub-properties:
           </contributor>
         </contributors>
         <titles>
-          <title xml:lang="en">Wonderful Sculpture Exhibition</title>
-          <title xml:lang="en" titleType="Subtitle">A retrospective of the pretend work of Eleanor Dumbill</title>
+          <title xml:lang="en">Wonderful Sculpture</title>
+          <title xml:lang="en" titleType="Subtitle">Crocodile in repose</title>
         </titles>
         <dates>
           <date dateType="Created">2022-08-01</date>
