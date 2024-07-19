@@ -18,7 +18,7 @@ Sub-properties:
   <portfolioItems>
     <portfolioItem portfolioItemType="Artefact">
       <artefact artefactType="sculpture">
-        <identifier IdentifierType="URL">/prvoices_schema/wiki/Artefact</identifier>
+        <identifier IdentifierType="URL">https://sculpture.org/this-is-a-sculpture</identifier>
         <contributors>
           <contributor contributorType="sculptor">
             <contributorName nameType="Personal">Dumbill, Eleanor</contributorName>
