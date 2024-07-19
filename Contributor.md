@@ -491,44 +491,6 @@ _Controlled List Values:_
 * Writing – original draft
 * Writing – review & editing
 
-* Actor
-* Animator
-* Author of introduction
-* Author of screenplay
-* Calligrapher
-* Choreographer
-* Cinematographer
-* Composer
-* Conductor
-* Conference organizer
-* Costume designer
-* Curator
-* Dancer
-* Designer
-* Director
-* Exhibitor
-* Film editor
-* Hosting Institution
-* Illustrator
-* Instrumentallist
-* Librettist
-* Lighting designer
-* Lyricist
-* Musician
-* Performer
-* Photographer
-* Printmaker
-* Producer
-* Production personnel
-* Programmer
-* Recording engineer
-* Researcher
-* Set designer
-* Singer
-* Translator
-* Videographer
-* Vocalist
-
 ## contributorName
 
 **Occurrences**: 1
