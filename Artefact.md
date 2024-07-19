@@ -1,6 +1,6 @@
 # Artefact
 
-A reference to a digital object that represents non-text artefact outputs. 
+A reference to a digital object that represents a non-text artefact output. 
 
 Sub-properties:
 
