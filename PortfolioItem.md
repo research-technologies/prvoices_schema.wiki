@@ -29,29 +29,16 @@ Sub-properties:
 ```
   <portfolioItems>
     <portfolioItem portfolioItemType="Artefact">
-      <portfolioItemIdentifier portfolioItemIdentifierType="DOI">10.1234/d28ghgfr</portfolioItemIdentifier>
-      <contributors>
-        <contributor contributorType="Illustrator">
-          <contributorName nameType="Personal">Garcia, Sofia</contributorName>
-          <givenName>Sofia</givenName>
-          <familyName>Garcia</familyName>
-          <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
-          <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
-        </contributor>
-        <contributor contributorType="HostingInstitution">
-          <contributorName xml:lang="en" nameType="Organizational">California Digital Library</contributorName>
-          <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/03yrm5c26</nameIdentifier>
-        </contributor>
-      </contributors>
-      <titles>
-        <title xml:lang="en">Example title</title>
-        <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
-      </titles>
-      <dates>
-        <date dateType="Issued">2022-08-01</date>
-        <date dateType="Collected">2004-03-02/2005-06-02</date>
-        <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
-      </dates>
+      <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Artefact</portfolioItemIdentifier>
+    </portfolioItem>
+    <portfolioItem portfolioItemType="Event">  
+      <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Event</portfolioItemIdentifier>
+    </portfolioItem>
+    <portfolioItem portfolioItemType="Literature">  
+      <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Literature</portfolioItemIdentifier>
+    </portfolioItem>
+   <portfolioItem portfolioItemType="Collection">  
+      <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Collection</portfolioItemIdentifier>
     </portfolioItem>
   </portfolioItems>
 ```
