@@ -5,7 +5,7 @@ A reference to a digital object that represents a non-text artefact output.
 Sub-properties:
 
 * [artefactType](#artefactType) (M)
-* [identifier](identifier) (M)
+* [identifier](#identifier) (M)
 * [contributor](#contributor) (M)
   * [contributorName](#contributorname)
     * [nameType](#nametype)
