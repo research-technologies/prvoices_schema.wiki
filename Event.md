@@ -5,8 +5,6 @@ An event that is also a research output.
 Sub-properties:
 
 * [eventType](#eventType) (M)
-* [eventIdentifier](#eventidentifier)
-  * [eventIdentifierType](#eventidentifiertype)
 * [contributor](#contributor) (M)
   * [contributorName](#contributorname)
     * [nameType](#nametype)
@@ -24,7 +22,6 @@ Sub-properties:
 **Example XML**
 ```
   <event eventType="Festival">
-    <artefactIdentifier artefactIdentifierType="URL">https://my.festical.org/12345</artefactIdentifier>
     <contributors>
       <contributor>
         <contributorName nameType="Personal">Garcia, Sofia</contributorName>
