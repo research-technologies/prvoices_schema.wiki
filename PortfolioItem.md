@@ -19,20 +19,67 @@ Sub-properties:
 ```
   <portfolioItems>
     <portfolioItem portfolioItemType="Artefact">
-      <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Artefact</portfolioItemIdentifier>
+      <artefact artefactType="sculpture">
+        <artefactIdentifier IdentifierType="URL">/prvoices_schema/wiki/Artefact</artefactIdentifier>
+        <contributors>
+          <contributor contributorType="sculptor">
+            <contributorName nameType="Personal">Dumbill, Eleanor</contributorName>
+            <givenName>Eleanor</givenName>
+            <familyName>Dumbill</familyName>
+            <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
+            <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
+          </contributor>
+          <contributor contributorType="HostingInstitution">
+            <contributorName xml:lang="en" nameType="Organizational">Victoria and Albert Museum</contributorName>
+            <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/034hh2e11</nameIdentifier>
+          </contributor>
+        </contributors>
+        <titles>
+          <title xml:lang="en">Wonderful Sculpture Exhibition</title>
+          <title xml:lang="en" titleType="Subtitle">A retrospective of the pretend work of Eleanor Dumbill</title>
+        </titles>
+        <dates>
+          <date dateType="Created">2022-08-01</date>
+          <date dateType="Collected">2004-03-02/2005-06-02</date>
+          <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
+        </dates>
+        <geoLocation>
+          <geoLocationPlace>Kensington</geoLocationPlace>
+          <geoLocationPoint>
+            <pointLongitude>-52.000000</pointLongitude>
+            <pointLatitude>69.000000</pointLatitude>
+          </geoLocationPoint>
+        </geoLocation>
+        <geoLocation>
+          <geoLocationBox>
+            <westBoundLongitude>-123.27</westBoundLongitude>
+            <eastBoundLongitude>-123.225</eastBoundLongitude>
+            <southBoundLatitude>49.24</southBoundLatitude>
+            <northBoundLatitude>49.28</northBoundLatitude>
+          </geoLocationBox>
+        </geoLocation>
+      </artefact>
     </portfolioItem>
     <portfolioItem portfolioItemType="Event">  
       <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Event</portfolioItemIdentifier>
+      <event eventType="exhibition">
+      ...
+      </event>
     </portfolioItem>
     <portfolioItem portfolioItemType="Literature">  
       <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Literature</portfolioItemIdentifier>
+      <literature literatureType="guide">
+      ...
+      </event>
     </portfolioItem>
    <portfolioItem portfolioItemType="Collection">  
       <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Collection</portfolioItemIdentifier>
+      <collection collectionType="catalogue">
+      ...
+      </event>
     </portfolioItem>
   </portfolioItems>
 ```
-
 
 ## portfolioItemType
 
@@ -47,6 +94,7 @@ _Use the controlled list values:_
 * [[Artefact]]
 * [[Event]]
 * [[Literature]]
+* [[Collection]]
 
 See the individual portfolioItem pages for definitions, examples, and usage notes.
 
