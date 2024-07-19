@@ -21,28 +21,43 @@ Sub-properties:
 
 **Example XML**
 ```
-  <event eventType="Festival">
+  <event eventType="Exhibition">
     <contributors>
-      <contributor>
-        <contributorName nameType="Personal">Garcia, Sofia</contributorName>
-        <givenName>Sofia</givenName>
-        <familyName>Garcia</familyName>
+      <contributor contributorType="Curator">
+        <contributorName nameType="Personal">Fyson, Will</contributorName>
+        <givenName>Will</givenName>
+        <familyName>Fyson</familyName>
         <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
-        <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Arizona State University</affiliation>
+        <affiliation affiliationIdentifier="https://ror.org/034hh2e11" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Victoria and Albert Museum</affiliation>
       </contributor>
       <contributor>
-        <contributorName xml:lang="en" nameType="Organizational">Royal College of Music</creatorName>
-        <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/04kwn3124</nameIdentifier>
+        <contributorName xml:lang="en" nameType="Organizational">Victoria and Albert Museum</creatorName>
+        <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/034hh2e11</nameIdentifier>
       </contributor>
     </contributors>
     <titles>
-      <title xml:lang="en">Example title</title>
-      <title xml:lang="en" titleType="Subtitle">Example subtitle</title>
+      <title xml:lang="en">Wonderful Sculpture Exhibition</title>
+      <title xml:lang="en" titleType="Subtitle">A retrospective of the pretend work of Eleanor Dumbill</title>
     </titles>
     <dates>
-      <date dateType="Duration">2024-06-15/2024-08-01</date>
-      <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
+      <date dateType="Duration">2024-01-01/2024-06-30</date>
+      <date dateType="Other" dateInformation="Conceptualized">2023-01-01</date>
     </dates>
+    <geoLocation>
+      <geoLocationPlace>Kensington</geoLocationPlace>
+      <geoLocationPoint>
+        <pointLongitude>-52.000000</pointLongitude>
+        <pointLatitude>69.000000</pointLatitude>
+      </geoLocationPoint>
+    </geoLocation>
+    <geoLocation>
+      <geoLocationBox>
+        <westBoundLongitude>-123.27</westBoundLongitude>
+        <eastBoundLongitude>-123.225</eastBoundLongitude>
+        <southBoundLatitude>49.24</southBoundLatitude>
+        <northBoundLatitude>49.28</northBoundLatitude>
+      </geoLocationBox>
+    </geoLocation>
   </event>
 ```
 
