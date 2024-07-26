@@ -17,6 +17,7 @@ Sub-properties:
   * [dateType](#dateType)
   * [dateInfomation](#dateType)
 * [geoLocation](#geoLocation)
+* [[files]]
 
 
 **Example XML**
@@ -58,6 +59,7 @@ Sub-properties:
         <northBoundLatitude>49.28</northBoundLatitude>
       </geoLocationBox>
     </geoLocation>
+    <files>...</files>
   </event>
 ```
 
