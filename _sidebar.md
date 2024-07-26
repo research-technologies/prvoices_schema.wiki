@@ -17,5 +17,5 @@
 * [[Literature]]
 * [[Files]]
 * [[Related Item]]
-* [[Current Research Institute]]
+* [[Organisational Unit]]
 * [[Rights Statement]]
