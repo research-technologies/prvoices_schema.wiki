@@ -30,3 +30,9 @@ Example XML
 _Controlled List Value:_
 
 * RAiD
+
+
+***
+
+
+Based on [DataCite Identifier](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/identifier/)
