@@ -39,3 +39,8 @@ _Controlled List Values:_
 * Other
 
 The titleType subproperty is used when more than a single title is provided. Unless otherwise indicated by titleType, a title is considered to be the main title.
+
+***
+
+
+Based on [DataCite Title](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/title/)
