@@ -66,3 +66,8 @@ _Controlled List Values:_
 * [Software](https://github.com/research-technologies/prvoices_schema/wiki/Software)
 * [Thesis](https://github.com/research-technologies/prvoices_schema/wiki/Thesis)
 * [Website](https://github.com/research-technologies/prvoices_schema/wiki/Website)
+
+***
+
+
+Based on [DataCite Description](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/description/)
