@@ -34,4 +34,7 @@ Definition: The type of the AlternateIdentifier.
 
 Free text.
 
-## Used by
+***
+
+
+Based on [DataCite Alternate Identifier](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/alternateidentifier/)
