@@ -16,3 +16,7 @@ Free text.
     The metadata associated with this portfolio is available under a CC0 license. Portfolio items may be available under different licenses.
 </rightsStatement>
 ```
+***
+
+
+Based on [DataCite Description](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/description/)
