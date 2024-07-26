@@ -9,7 +9,6 @@
 * [[Alternate Identifier]]
 * [[Subject]]
 * [[Funder]]
-* [[Date Range of Outputs]]
 * [[Project]]
 * [[Research Group]]
 * [[PortfolioItem]]
