@@ -16,6 +16,6 @@
 * [[Artefact]]
 * [[Literature]]
 * [[Files]]
-* [[Related Output]]
+* [[Related Item]]
 * [[Current Research Institute]]
 * [[Rights Statement]]
