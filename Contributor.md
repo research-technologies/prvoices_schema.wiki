@@ -644,3 +644,8 @@ Writer of supplementary textual content
 Writer of television story
 Writing – original draft
 Writing – review & editing
+
+***
+
+
+Based on [DataCite Creator](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/creator/) and [DataCite Contributor](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/contributor/)
