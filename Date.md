@@ -69,3 +69,8 @@ May be used to provide more information about the publication, release, or colle
 * Online educational resource
 * Patent
 * Performance
+
+***
+
+
+Based on [DataCite Date](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/date/)
