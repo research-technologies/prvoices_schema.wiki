@@ -7,7 +7,6 @@
 * [[Date]]
 * [[Publisher]]
 * [[Alternate Identifier]]
-* [[Web Address (URL)]]
 * [[Subject]]
 * [[Funder]]
 * [[Date Range of Outputs]]
@@ -21,4 +20,3 @@
 * [[Related Output]]
 * [[Current Research Institute]]
 * [[Rights Statement]]
-<!--* [[Year]]-->
