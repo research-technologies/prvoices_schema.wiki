@@ -133,3 +133,8 @@ Example: Socioenvironmental Monitoring of the Amazon Basin and Xingu
 * [Software](https://github.com/research-technologies/prvoices_schema/wiki/Software)
 * [Thesis](https://github.com/research-technologies/prvoices_schema/wiki/Thesis)
 * [Website](https://github.com/research-technologies/prvoices_schema/wiki/Website)
+
+***
+
+
+Based on [DataCite Funding Reference](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/fundingreference/)
