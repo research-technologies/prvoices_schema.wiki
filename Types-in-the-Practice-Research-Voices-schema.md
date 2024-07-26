@@ -1,0 +1,1 @@
+Our approach to types in this schema
