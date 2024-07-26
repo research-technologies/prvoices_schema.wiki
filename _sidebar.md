@@ -10,7 +10,7 @@
 * [[Subject]]
 * [[Funder]]
 * [[Project]]
-* [[Research Group]]
+<!--* [[Research Group]]-->
 * [[PortfolioItem]]
 * [[Event]]
 * [[Artefact]]
