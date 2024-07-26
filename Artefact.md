@@ -71,6 +71,8 @@ Sub-properties:
 
 **Allowed values, examples, other constraints**:
 
+Please see general note on our approach to [Types in the Practice Research Voices schema](/prvoices_schema/wiki/Types)
+
 _Use the controlled list values:_
 
 * PhysicalObject [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#physicalobject)
