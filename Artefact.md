@@ -81,7 +81,7 @@ _Use the controlled list values:_
   * Ceramics [Getty AAT](http://vocab.getty.edu/page/aat/300151343)
   * Jewellery [Getty AAT](http://vocab.getty.edu/page/aat/300209286)
   * Metalwork [Getty AAT](http://vocab.getty.edu/page/aat/300015336)
-  * Building [Getty AAT](http://vocab.getty.edu/page/aat/300422821)
+  * Building [Getty AAT](http://vocab.getty.edu/page/aat/300263552)
   * Instrument [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#instrument)
 * VisualMedia [DataCite 1](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#audiovisual) [DataCite 2](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#image) [COAR](https://vocabularies.coar-repositories.org/resource_types/c_c513/)
   * StillImage [COAR](https://vocabularies.coar-repositories.org/resource_types/c_ecc8/)
@@ -89,13 +89,13 @@ _Use the controlled list values:_
     * Painting [schema.org](https://schema.org/Painting)
     * Photograph [schema.org](https://schema.org/Photograph)
     * Artwork [schema.org](https://schema.org/VisualArtwork)
-    * [[Illustration]]
-    * [[DigitalVisualMedia]]
+    * Illustration [Getty AAT](http://vocab.getty.edu/page/aat/300015578)
+    * DigitalVisualMedia [Getty AAT](http://vocab.getty.edu/page/aat/300386810)
   * MovingImage [COAR](https://vocabularies.coar-repositories.org/resource_types/c_8a7e/)
     * [[DigitalTime-basedMedia]]
-    * [[Animation]]
+    * Animation [Getty AAT](http://vocab.getty.edu/page/aat/300411663)
     * Film [schema.org](https://schema.org/Movie) [COAR](https://vocabularies.coar-repositories.org/resource_types/c_12ce/)
-    * [[Documentary]]
+    * Documentary [Getty AAT](http://vocab.getty.edu/page/aat/300375156)
     * [[Audio-visualPresentation]]
     * TVEpisode [schema.org](https://schema.org/TVEpisode)
     * TVClip [schema.org](https://schema.org/TVClip)
@@ -103,10 +103,10 @@ _Use the controlled list values:_
 * Sound [COAR](https://vocabularies.coar-repositories.org/resource_types/c_18cc/) [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#sound)
   * MusicalComposition [COAR](https://vocabularies.coar-repositories.org/resource_types/c_18cd/) [schema.org](https://schema.org/MusicComposition)
   * MusicRecording [schema.org](https://schema.org/MusicRecording)
-  * [[SpokenWord]]
+  * SpokenWord [Getty AAT](http://vocab.getty.edu/page/aat/300028633)
     * RadioPlay [schema.org](https://schema.org/RadioEpisode)
     * RadioClip [schema.org](https://schema.org/RadioClip)
-    * [[PoetryRecording]]
+    * PoetryRecording [Getty AAT](http://vocab.getty.edu/page/aat/300417619)
     * AudioBook [schema.org](https://schema.org/Audiobook)
     * Podcast [schema.org](https://schema.org/PodcastEpisode)
 * InteractiveResource [COAR](https://vocabularies.coar-repositories.org/resource_types/c_e9a0/) [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#interactiveresource)
@@ -115,15 +115,15 @@ _Use the controlled list values:_
 * Design [COAR](https://vocabularies.coar-repositories.org/resource_types/542X-3S04/)
   * IndustrialDesign [COAR](https://vocabularies.coar-repositories.org/resource_types/JBNF-DYAD/)
   * LayoutDesign [COAR](https://vocabularies.coar-repositories.org/resource_types/BW7T-YM2G/)
-  * [[FashionDesign]]
-  * [[TextileDesign]]
-  * [[GraphicDesign]]
-  * [[InteriorDesign]]
-  * [[ArchitecturalDesign]]
-  * [[MultimediaDesign]]
+  * FashionDesign [Getty AAT](http://vocab.getty.edu/page/aat/300138708)
+  * TextileDesign [Getty AAT](http://vocab.getty.edu/page/aat/300435243)
+  * GraphicDesign [Getty AAT](http://vocab.getty.edu/page/aat/300054181)
+  * InteriorDesign [Getty AAT](http://vocab.getty.edu/page/aat/300054184)
+  * ArchitecturalDesign [Getty AAT](http://vocab.getty.edu/page/aat/300034787)
+  * MultimediaDesign [Getty AAT](http://vocab.getty.edu/page/aat/300047910)
   * [[SoundDesign]]
   * [[ExhibitionDesign]]
-  * [[TheatreDesign]]
+  * TheatreDesign [Getty AAT](http://vocab.getty.edu/page/aat/300054190)
 * Dataset [COAR](https://vocabularies.coar-repositories.org/resource_types/c_ddb1/) [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#dataset) [schema.org](https://schema.org/Dataset)
   * AggregatedData [COAR](https://vocabularies.coar-repositories.org/resource_types/ACF7-8YT9/)
   * ClinicalTrialData [COAR](https://vocabularies.coar-repositories.org/resource_types/c_cb28/)
