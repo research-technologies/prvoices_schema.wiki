@@ -77,11 +77,11 @@ _Use the controlled list values:_
 
 * PhysicalObject [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#physicalobject)
   * Sculpture [schema.org](https://schema.org/Sculpture)
-  * Installation - Large-scale, mixed-media constructions, often designed for a specific place or for a temporary period of time (from  [Tate.org.uk](https://www.tate.org.uk/art/art-terms/i/installation-art))
-  * Ceramics - The process and the products of forming vessels and other objects with clay and other ceramic materials (from [Google Arts and Culture](https://artsandculture.google.com/entity/pottery/m064rk?hl=en))
-  * [[Jewellery]]
-  * [[Metalwork]]
-  * [[Building]]
+  * Installation [Getty AAT](http://vocab.getty.edu/page/aat/300047896)
+  * Ceramics [Getty AAT](http://vocab.getty.edu/page/aat/300151343)
+  * Jewellery [Getty AAT](http://vocab.getty.edu/page/aat/300209286)
+  * Metalwork [Getty AAT](http://vocab.getty.edu/page/aat/300015336)
+  * Building [Getty AAT](http://vocab.getty.edu/page/aat/300422821)
   * Instrument [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#instrument)
 * VisualMedia [DataCite 1](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#audiovisual) [DataCite 2](https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/resourceTypeGeneral/#image) [COAR](https://vocabularies.coar-repositories.org/resource_types/c_c513/)
   * StillImage [COAR](https://vocabularies.coar-repositories.org/resource_types/c_ecc8/)
