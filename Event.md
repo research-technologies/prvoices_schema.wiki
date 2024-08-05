@@ -1,6 +1,6 @@
 # Event
 
-An event that is also a research output. 
+An event that can also be considered as a research output. 
 
 Sub-properties:
 
