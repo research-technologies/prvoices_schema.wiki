@@ -4,21 +4,22 @@ A reference to an ordered collection of things as distinct from the portfolio co
 
 Sub-properties:
 
-* [artefactType](#artefactType) (M)
-* [identifier](#identifier) (M)
-* [contributor](#contributor) (M)
-  * [contributorName](#contributorname)
-    * [nameType](#nametype)
-  * [givenName](#givenname)
-  * [familyName](#familyname)
-  * [role](#role)
-* [title](#title)
-  * [titleType](#titletype)
+* [collectionType](#collectionType) (M)
+* [identifier](identifier) (M)
+* [contributor](contributor) (M)
+  * [contributorName](contributor#contributorname)
+    * [nameType](contributor#nametype)
+  * [givenName](contributor#givenname)
+  * [familyName](contributor#familyname)
+  * [role](contributor#role)
+* [title](title)
+  * [titleType](title#titletype)
 * [date](date)
   * [dateType](date#dateType)
   * [dateInfomation](date#dateInformation)
 * [Extent](extent)
   * [extentType](extent#extentType)
+  * [extentUnit](extent#extentUnit)
 
 **Example XML**
 ```
@@ -35,6 +36,7 @@ Sub-properties:
     <titles>
       <title xml:lang="en">Campfire bubblers</title>
     </titles>
+  <extent extentType="duration" extentUnit="hours">20</extent>
   </artefact>
 ```
 
