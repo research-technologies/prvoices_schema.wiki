@@ -25,7 +25,7 @@ Sub-properties:
   <collection artefactType="playlist">
     <identifier IdentifierType="URL">https://open.spotify.com/playlist/4Qf3fggT4nVn3DUurOKcYz</identifier>
     <contributors>
-      <contributor contributorType="sculptor">
+      <contributor contributorType="Compiler">
         <contributorName nameType="Personal">Dyer, Thomas</contributorName>
         <givenName>Thomas</givenName>
         <familyName>Dyer</familyName>
