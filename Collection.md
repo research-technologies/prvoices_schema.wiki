@@ -14,9 +14,9 @@ Sub-properties:
   * [role](#role)
 * [title](#title)
   * [titleType](#titletype)
-* [date](#date)
-  * [dateType](#dateType)
-  * [dateInfomation](#dateType)
+* [date](date)
+  * [dateType](date#dateType)
+  * [dateInfomation](date#dateInformation)
 * [Extent](extent)
   * [extentType](extent#extentType)
 
