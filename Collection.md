@@ -50,10 +50,11 @@ Please see general note on our approach to [Types in the Practice Research Voice
 
 _Use the controlled list values:_
 
-* MusicPlaylist [scehma.org](https://schema.org/MusicPlaylist)
-* MusicAlbum [schema.org](https://schema.org/MusicAlbum)
 * Menu [schema.org](https://schema.org/Menu)
-* TVSeries [scehma.org](https://schema.org/TVSeries)
-* TVSeason [scehma.org](https://schema.org/TVSeason)
-* RadioSeries [scehma.org](https://schema.org/RadioSeries)
+* MusicAlbum [schema.org](https://schema.org/MusicAlbum)
+* MusicPlaylist [scehma.org](https://schema.org/MusicPlaylist)
 * RadioSeason [scehma.org](https://schema.org/RadioSeason)
+* RadioSeries [scehma.org](https://schema.org/RadioSeries)
+* TVSeason [scehma.org](https://schema.org/TVSeason)
+* TVSeries [scehma.org](https://schema.org/TVSeries)
+
