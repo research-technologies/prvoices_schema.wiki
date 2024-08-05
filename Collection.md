@@ -1,6 +1,6 @@
 # Collection
 
-An ordered collection digital object that represents as distinct from the portfolio contents, but contained within it. 
+A reference to an ordered collection of things as distinct from the portfolio contents, but contained within it. 
 
 Sub-properties:
 
