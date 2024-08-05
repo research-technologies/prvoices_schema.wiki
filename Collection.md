@@ -36,7 +36,7 @@ Sub-properties:
     <titles>
       <title xml:lang="en">Campfire bubblers</title>
     </titles>
-  <extent extentType="duration" extentUnit="hours">20</extent>
+    <extent extentType="duration" extentUnit="hours">20</extent>
   </artefact>
 ```
 
