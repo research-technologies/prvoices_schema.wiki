@@ -60,3 +60,7 @@ _Use the controlled list values:_
 * TVSeason [scehma.org](https://schema.org/TVSeason)
 * TVSeries [scehma.org](https://schema.org/TVSeries)
 
+
+Back to : [[Literature]]
+
+On to : [[Files]]
