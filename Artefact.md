@@ -203,3 +203,7 @@ See [[Date]] for details
 **Allowed values, examples, other constraints**:
 
 Based on https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/geolocation/
+
+Back to : [[Event]]
+
+On to : [[Literature]]
