@@ -98,4 +98,6 @@ _Use the controlled list values:_
 
 See the individual portfolioItem pages for definitions, examples, and usage notes.
 
+Back to : [[Project]]
 
+On to : [[Event]]
