@@ -18,6 +18,7 @@ Sub-properties:
   * [dateType](#dateType)
   * [dateInfomation](#dateType)
 * [geoLocation](#location)
+* [[contextStatement|Context Statement]]
 
 **Example XML**
 ```
@@ -60,6 +61,9 @@ Sub-properties:
         <northBoundLatitude>49.28</northBoundLatitude>
       </geoLocationBox>
     </geoLocation>
+    <contextStatement>
+    ...
+    </contextStatement>
   </artefact>
 ```
 
