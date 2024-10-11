@@ -12,7 +12,7 @@ Sub-properties:
 * [relationType](#relationtype)
 * [relatedItemIdentifier](#relateditemidentifier)
   * [relatedItemIdentifierType](#relateditemidentifiertype)
-* [creator](#creator)
+* [contributor](#creator)
   * [creatorName](#creatorname)
   * [nameType](#nametype)
   * [givenName](#givenname)
@@ -31,12 +31,23 @@ Sub-properties:
       <titles>
         <title>Journal of Metadata Examples</title>
       </titles>
-      <publicationYear>2022</publicationYear>
-      <volume>3</volume>
-      <issue>4</issue>
-      <firstPage>20</firstPage>
-      <lastPage>35</lastPage>
-      <publisher>Example Publisher</publisher>
+      <contributors>
+        <contributor contributorType="Curator">
+          <contributorName nameType="Personal">Fyson, Will</contributorName>
+          <givenName>Will</givenName>
+          <familyName>Fyson</familyName>
+          <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
+          <affiliation affiliationIdentifier="https://ror.org/034hh2e11" affiliationIdentifierScheme="ROR" schemeURI="https://ror.org">Victoria and Albert Museum</affiliation>
+        </contributor>
+        <contributor>
+          <contributorName xml:lang="en" nameType="Organizational">Victoria and Albert Museum</contributorName>
+          <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/034hh2e11</nameIdentifier>
+        </contributor>
+      </contributors>
+      <dates>
+        <date dateType="Duration">2024-01-01/2024-06-30</date>
+        <date dateType="Other" dateInformation="Conceptualized">2023-01-01</date>
+      </dates>
     </relatedItem>
   </relatedItems>
 ```
