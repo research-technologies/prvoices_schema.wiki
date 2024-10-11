@@ -45,3 +45,7 @@ _Controlled List Values:_
 * ROR
 * ISNI
 * URL
+
+Back to : [[Related Item]]
+
+On to : [[Rights statement]]
