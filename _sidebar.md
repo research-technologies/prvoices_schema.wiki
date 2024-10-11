@@ -15,6 +15,7 @@
 * [[Event]]
 * [[Artefact]]
 * [[Literature]]
+* [[Collection]]
 * [[Files]]
 * [[Related Item]]
 * [[Organisational Unit]]
