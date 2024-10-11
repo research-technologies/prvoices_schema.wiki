@@ -88,3 +88,7 @@ _Use the controlled list values:_
 * TheaterEvent [schema.org](https://schema.org/TheaterEvent)
 * VisualArtsEvent [schema.org](https://schema.org/VisualArtsEvent)
 * [[DesignCharrette]]
+
+Back to : [[Portfolio Item]]
+
+On to : [[Artefact]]
