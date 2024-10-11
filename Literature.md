@@ -45,6 +45,10 @@ Sub-properties:
       <date dateType="Duration">2024-06-15/2024-08-01</date>
       <date dateType="Other" dateInformation="Conceptualized">2020-01-01</date>
     </dates>
+    <contextStatement>
+    ...
+    </contextStatement>
+    <files>...</files>
   </literature>
 ```
 
