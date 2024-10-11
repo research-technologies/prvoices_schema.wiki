@@ -65,6 +65,8 @@ Sub-properties:
     <contextStatement>
     ...
     </contextStatement>
+    <files>...</files>
+
   </artefact>
 ```
 
