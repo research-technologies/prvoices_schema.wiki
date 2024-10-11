@@ -98,3 +98,7 @@ Examples:
 
 
 Based on [DataCite Publisher](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/publisher/)
+
+Back to : [[Date]]
+
+On to : [[Alternate Identifier]]
