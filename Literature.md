@@ -110,3 +110,6 @@ _Use the controlled list values:_
 * trademark [COAR](https://vocabularies.coar-repositories.org/resource_types/H6QP-SC1X/)      
 * workflow [COAR](https://vocabularies.coar-repositories.org/resource_types/c_393c/)
 
+Back to : [[Artefact]]
+
+On to : [[Collection]]
