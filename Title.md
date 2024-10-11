@@ -44,3 +44,7 @@ The titleType subproperty is used when more than a single title is provided. Unl
 
 
 Based on [DataCite Title](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/title/)
+
+Back to : [[Portfolio Identifier]]
+
+On to : [[Contributor]]
