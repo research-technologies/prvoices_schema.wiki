@@ -70,13 +70,13 @@ Sub-properties:
       <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Literature</portfolioItemIdentifier>
       <literature literatureType="guide">
       ...
-      </event>
+      </literature>
     </portfolioItem>
    <portfolioItem portfolioItemType="Collection">  
       <portfolioItemIdentifier portfolioItemIdentifierType="URL">/prvoices_schema/wiki/Collection</portfolioItemIdentifier>
       <collection collectionType="catalogue">
       ...
-      </event>
+      </collection>
     </portfolioItem>
   </portfolioItems>
 ```
