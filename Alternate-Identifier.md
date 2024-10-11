@@ -38,3 +38,7 @@ Free text.
 
 
 Based on [DataCite Alternate Identifier](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/alternateidentifier/)
+
+Back to : [[Publisher]]
+
+On to : [[Subject]]
