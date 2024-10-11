@@ -45,7 +45,7 @@ Sub-properties:
         </contributor>
       </contributors>
     </file>
-  </file>
+  </files>
 ```
 ## id
 **Obligation**: Mandatory
