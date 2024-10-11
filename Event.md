@@ -59,6 +59,9 @@ Sub-properties:
         <northBoundLatitude>49.28</northBoundLatitude>
       </geoLocationBox>
     </geoLocation>
+    <contextStatement>
+    ...
+    </contextStatement>
     <files>...</files>
   </event>
 ```
