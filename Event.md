@@ -17,8 +17,8 @@ Sub-properties:
   * [dateType](#dateType)
   * [dateInfomation](#dateType)
 * [geoLocation](#geoLocation)
+* [[contextStatement|Context Statement]]
 * [[files]]
-
 
 **Example XML**
 ```
