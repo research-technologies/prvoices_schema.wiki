@@ -11,8 +11,7 @@
 * [[Subject]]
 * [[Funder]]
 * [[Project]]
-<!--* [[Research Group]]-->
-* [[PortfolioItem]]
+* [[Portfolio Item]]
 * [[Event]]
 * [[Artefact]]
 * [[Literature]]
