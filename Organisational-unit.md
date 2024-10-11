@@ -20,7 +20,7 @@ Sub-properties:
     <organisationalUnit organisationalUnitType="School" organisationalUnitIdentifier="https://research.brighton.ac.uk/en/organisations/school-of-art-and-media" organisationalUnitIdentifierType="URL">
       School of Art and Media
     </organisationalUnit>
-</OrganisationalUnits>
+</organisationalUnits>
 ```
 
 ## organisationalUnitType
