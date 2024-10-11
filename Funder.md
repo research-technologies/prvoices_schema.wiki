@@ -138,3 +138,7 @@ Example: Socioenvironmental Monitoring of the Amazon Basin and Xingu
 
 
 Based on [DataCite Funding Reference](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/fundingreference/)
+
+Back to : [[Subject]]
+
+On to : [[Project]]
