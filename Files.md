@@ -166,3 +166,7 @@ Example: https://spdx.org/licenses/
 ## contributor
 
 See [[Contributor]] for details
+
+Back to : [[Collection]]
+
+On to : [[Related Item]]
