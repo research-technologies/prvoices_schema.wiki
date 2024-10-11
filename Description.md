@@ -71,3 +71,7 @@ _Controlled List Values:_
 
 
 Based on [DataCite Description](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/description/)
+
+Back to : [[Contributor]]
+
+On to : [[Context Statement]]
