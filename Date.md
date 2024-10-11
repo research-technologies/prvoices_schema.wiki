@@ -74,3 +74,7 @@ May be used to provide more information about the publication, release, or colle
 
 
 Based on [DataCite Date](https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/date/)
+
+Back to : [[Keywords]]
+
+On to : [[Publisher]]
