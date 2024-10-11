@@ -13,7 +13,8 @@
         <xhtml:title>Project Framework</xhtml:title>
         <xhtml:p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. <xhtml:em>Integer augue felis</xhtml:em>, 
 sollicitudin vitae condimentum quis, vehicula vehicula est. Quisque viverra venenatis lacinia. Suspendisse molestie
- nibh ligula, vitae efficitur enim malesuada ac. Proin tempus mattis neque, vitae dictum sapien consequat et.</xhtml:p>
+ nibh ligula, vitae efficitur enim malesuada ac. Proin tempus mattis neque, vitae dictum sapien consequat 
+et.</xhtml:p>
     <xhtml:p> Mauris vulputate varius magna, at rhoncus dui vestibulum id. Aliquam aliquam diam ut enim accumsan, 
 nec elementum dolor convallis. Duis porta non libero eu blandit. Aenean augue est, eleifend ut diam id, pulvinar 
 pulvinar dolor. Etiam non mauris sodales, pharetra leo feugiat, venenatis velit. Aenean accumsan, lorem et euismod
@@ -26,10 +27,11 @@ laoreet risus vel posuere.</xhtml:p>
 Phasellus risus ligula, varius ut velit accumsan, cursus cursus nisl. Suspendisse faucibus elit non purus tempor 
 commodo. Proin interdum blandit urna, sollicitudin cursus libero tincidunt eget. Aliquam condimentum nec augue vitae 
 tincidunt. Donec vitae consectetur sapien.</xhtml:p>
-    <xhtml:p>Ut dictum ultrices porta. Phasellus scelerisque porttitor augue, eu finibus felis gravida a. Orci varius
- natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque habitant morbi tristique 
-senectus et netus et malesuada fames ac turpis egestas. Curabitur malesuada sodales leo sed eleifend. Nam ac tristique 
-velit. Pellentesque tincidunt urna ac iaculis pretium. Morbi nec erat et elit facilisis suscipit.</xhtml:p>
+    <xhtml:p>Ut dictum ultrices porta. Phasellus scelerisque porttitor augue, eu finibus felis gravida a. Orci 
+varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque habitant morbi
+ tristique senectus et netus et malesuada fames ac turpis egestas. Curabitur malesuada sodales leo sed eleifend.
+ Nam ac tristique velit. Pellentesque tincidunt urna ac iaculis pretium. Morbi nec erat et elit facilisis 
+suscipit.</xhtml:p>
     </xhtml:section>
     <xhtml:section>
         <xhtml:title>Research Insights</xhtml:title>
