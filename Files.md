@@ -39,21 +39,28 @@ Sub-properties:
       <format>application/vnd.openxmlformats-officedocument.wordprocessingml.document</format>
       <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" 
          rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/" 
-         rightsEmbedded="false">Creative Commons Attribution 4.0 International</rights>
-      <provenance provenanceScheme="C2PA" schemeURI="https://c2pa.org/specifications/specifications/1.3/specs/C2PA_Specification.html" 
-       provenanceEmbedded="true" embedFormat="Exif" />
+         rightsEmbedded="false">
+           Creative Commons Attribution 4.0 International
+      </rights>
+      <provenance provenanceScheme="C2PA" 
+         schemeURI="https://c2pa.org/specifications/specifications/1.3/specs/C2PA_Specification.html" 
+         provenanceEmbedded="true" embedFormat="Exif" />
       <contributors>
         <contributor contributorType="Illustrator">
           <contributorName nameType="Personal">Garcia, Sofia</contributorName>
           <givenName>Sofia</givenName>
           <familyName>Garcia</familyName>
-          <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">0000-0001-5727-2427</nameIdentifier>
+          <nameIdentifier schemeURI="https://orcid.org/" nameIdentifierScheme="ORCID">
+            0000-0001-5727-2427
+          </nameIdentifier>
           <affiliation affiliationIdentifier="https://ror.org/03efmqc40" affiliationIdentifierScheme="ROR" 
             schemeURI="https://ror.org">Arizona State University</affiliation>
         </contributor>
         <contributor contributorType="HostingInstitution">
           <contributorName xml:lang="en" nameType="Organizational">California Digital Library</contributorName>
-          <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">https://ror.org/03yrm5c26</nameIdentifier>
+          <nameIdentifier schemeURI="https://ror.org/" nameIdentifierScheme="ROR">
+            https://ror.org/03yrm5c26
+          </nameIdentifier>
         </contributor>
       </contributors>
     </file>
