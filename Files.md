@@ -16,10 +16,13 @@ Sub-properties:
   * [rightsIdentifier](#rightsidentifier)
   * [rightsIdentifierScheme](#rightsidentifierscheme)
   * [schemeURI](#schemeuri)
+  * [rightsEmbedded](#rightsembedded)
+  * [embedFormat](#embedformat)
 * [provenance](#provenance)
-  * [provenanceEmbeded](#provenanceembedded)
   * [provenanceScheme](#provenancescheme)
   * [schemeURI](#schemeuri)
+  * [provenanceEmbeded](#provenanceembedded)
+  * [embedFormat](#embedformat)
 * [contributor](#contributor)
   * [contributtorName](#contributorname)
     * [nameType](#nametype)
@@ -34,7 +37,8 @@ Sub-properties:
       <uri>https://researchdata.aston.ac.uk/id/file/11771</uri>
       <filename>AstonLockdownSurveyReadingCorpus_survey.docx</filename>
       <format>application/vnd.openxmlformats-officedocument.wordprocessingml.document</format>
-      <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</rights>
+      <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/" rightsEmbedded="false">Creative Commons Attribution 4.0 International</rights>
+      <provenance provenanceScheme="C2PA" schemeURI="https://c2pa.org/specifications/specifications/1.3/specs/C2PA_Specification.html" provenanceEmbedded="true" embedFormat="Exif" />
       <contributors>
         <contributor contributorType="Illustrator">
           <contributorName nameType="Personal">Garcia, Sofia</contributorName>
@@ -129,6 +133,10 @@ Apache License, Version 2.0
 
 * [schemeURI](#schemeuri)
 
+* [rightsEmbedded](#rightsembedded)
+
+* [embedFormat](#embedFormat)
+
 ### rightsURI
 **Occurrences**: 0-1
 
@@ -166,6 +174,91 @@ A list of identifiers for commonly-used licenses may be found here: (https://spd
 **Allowed values, examples, other constraints**:
 
 Example: https://spdx.org/licenses/
+
+### rightsEmbedded
+
+**Occurrences**: 0-1
+
+**Definition**: Boolean to indicate whether or not rights information is embedded in the file itself.
+
+**Allowed values, examples, other constraints**:
+
+Options: true, false, 0, 1
+
+### embedFormat
+
+**Occurrences**: 0-1
+
+**Definition**: The embeddable metadata format in which the embedded rights information appears if rights are embedded in file.
+
+**Allowed values, examples, other constraints**:
+
+Example: Exif, XMP, IPTC
+
+## provenance
+
+**Obligation**: Optional
+
+**Occurrences**: 0-1
+
+**Definition**: Any provenance information for this resource. 
+
+The assumption is that this property will be used to locate a CP2A Manifest for use to establish digital provenance of the file.
+
+**Allowed values, examples, other constraints**:
+
+See sub-properties
+
+**Sub-properties**:
+
+* [provenanceScheme](#provenancescheme)
+
+* [schemeURI](#schemeuri)
+
+* [provenanceEmbeded](#provenanceembedded)
+
+* [embedFormat](#embedformat)
+
+### provenanceScheme
+
+**Occurrences**: 0-1
+
+**Definition**: The name of the scheme.
+
+**Allowed values, examples, other constraints**:
+
+**Example**: C2PA
+
+### schemeURI
+
+**Occurrences**: 0-1
+
+**Definition**: The URI of the provenanceScheme.
+
+**Allowed values, examples, other constraints**:
+
+Example: https://c2pa.org/specifications/specifications/1.3/specs/C2PA_Specification.html
+
+### provenanceEmbedded
+
+**Occurrences**: 0-1
+
+**Definition**: Boolean to indicate whether or not provenance information is embedded in the file itself.
+
+**Allowed values, examples, other constraints**:
+
+Options: true, false, 0, 1
+
+### embedFormat
+
+**Occurrences**: 0-1
+
+**Definition**: The embeddable metadata format in which the embedded provenance information appears if provenance are embedded in file.
+
+**Allowed values, examples, other constraints**:
+
+Example: Exif, XMP, IPTC
+
 
 ## contributor
 
