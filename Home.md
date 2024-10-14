@@ -6,4 +6,6 @@ This schema introduces the structural element of the portfolio to help gather pr
 
 Where possible we have used existing schema definitions so as to not re-invent the wheel We go into more depth n the subject of [[Types]]. This together with the portfolio structure should equate to a blueprint for the implementation of a practice-based research friendly repository.
 
-Please [[read on|Portfolio]] to explore the details of this schema, or consult the [Example XML](../blob/main/example.xml) and [XSD](../blob/main/portfolio.xsd)
+Please [[read on|Portfolio]] to explore the details of this schema, or consult the [Example XML](../blob/main/example.xml) and [XSD (work in progress)](../blob/main/portfolio.xsd)
+
+There is also a [diagram of the schema (work in progress)](https://raw.githubusercontent.com/research-technologies/prvoices_schema/refs/heads/main/portfolio.svg) (N.B. you will need to download it an open it locally to play with the animations)
