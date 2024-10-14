@@ -8,4 +8,4 @@ Where possible we have used existing schema definitions so as to not re-invent t
 
 Please [[read on|Portfolio]] to explore the details of this schema, or consult the [Example XML](../blob/main/example.xml) and [XSD (work in progress)](../blob/main/portfolio.xsd)
 
-There is also a [diagram of the schema (work in progress)](https://raw.githubusercontent.com/research-technologies/prvoices_schema/refs/heads/main/portfolio.svg) (N.B. you will need to download it an open it locally to play with the animations)
+There is also a [diagram of the schema (work in progress)](https://raw.githubusercontent.com/research-technologies/prvoices_schema/refs/heads/main/portfolio.svg) (N.B. you will need to download it an open it locally to play with the animations... or scroll)
