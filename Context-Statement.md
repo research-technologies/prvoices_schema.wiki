@@ -4,7 +4,7 @@
 
 **Occurrences**: 1
 
-**Definition**: The context statement is designed to capture an overarching narrative for the portfolio. It may comprise a simple text statement or a defined XHTML subset for greater structured and richer content.
+**Definition**: The context statement is designed to capture an overarching narrative for the portfolio. It may comprise a simple text statement or a defined XHTML subset for greater structure and richer content.
 
 **Example XML**
 ```
